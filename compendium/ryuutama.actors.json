@@ -1,0 +1,607 @@
+{
+  "label": "キャラクター",
+  "folders": {
+    "Animals": "動物",
+    "Demons": "妖魔",
+    "Demonstones": "魔石",
+    "Eggs": "たまご",
+    "Gobroaches": "ゴブローチ",
+    "Intelligent Races": "知的種族",
+    "Magical Creatures": "魔法生物",
+    "NPCs": "NPC",
+    "Nekogoblins": "ネコゴブリン",
+    "Phantom Beasts": "幻獣",
+    "Phantom Plants": "幻樹",
+    "Undead": "不死",
+    "Wild Dragons": "ノラ竜"
+  },
+  "entries": {
+    "Anaconda": {
+      "name": "Anaconda",
+      "items": {
+        "Coil": {
+          "name": "Coil"
+        }
+      }
+    },
+    "Animal II": {
+      "name": "Animal II"
+    },
+    "Animal III": {
+      "name": "Animal III"
+    },
+    "Animal IV": {
+      "name": "Animal IV"
+    },
+    "Animal V": {
+      "name": "Animal V"
+    },
+    "Basilisk": {
+      "name": "Basilisk",
+      "items": {
+        "Petrifying Glance": {
+          "name": "Petrifying Glance"
+        }
+      }
+    },
+    "Black Death Skull": {
+      "name": "Black Death Skull",
+      "items": {
+        "Bringer of Death": {
+          "name": "Bringer of Death"
+        }
+      }
+    },
+    "Brave Bamboo": {
+      "name": "Brave Bamboo",
+      "items": {
+        "Bamboo of Anger": {
+          "name": "Bamboo of Anger"
+        }
+      }
+    },
+    "Calacassa": {
+      "name": "Calacassa"
+    },
+    "Charming Rafflesia": {
+      "name": "Charming Rafflesia",
+      "items": {
+        "Charming Aroma": {
+          "name": "Charming Aroma"
+        }
+      }
+    },
+    "Chimaera": {
+      "name": "Chimaera",
+      "items": {
+        "Fire Breath": {
+          "name": "Fire Breath"
+        }
+      }
+    },
+    "Cockatrice": {
+      "name": "Cockatrice",
+      "items": {
+        "Petrifying Beak": {
+          "name": "Petrifying Beak"
+        }
+      }
+    },
+    "Coppelia": {
+      "name": "Coppelia",
+      "items": {
+        "Man-iken": {
+          "name": "Man-iken"
+        }
+      }
+    },
+    "Death Grass": {
+      "name": "Death Grass",
+      "items": {
+        "Blade Trap": {
+          "name": "Blade Trap"
+        }
+      }
+    },
+    "Decayter": {
+      "name": "Decayter",
+      "items": {
+        "Rotting": {
+          "name": "Rotting"
+        }
+      }
+    },
+    "Demoncat": {
+      "name": "Demoncat",
+      "items": {
+        "Boisterous Dance": {
+          "name": "Boisterous Dance"
+        }
+      }
+    },
+    "Dragon Madder": {
+      "name": "Dragon Madder",
+      "items": {
+        "Mid-Magic": {
+          "name": "Mid-Magic"
+        }
+      }
+    },
+    "Dulahan": {
+      "name": "Dulahan",
+      "items": {
+        "Blade of Magic": {
+          "name": "Blade of Magic"
+        }
+      }
+    },
+    "Earth Tiger": {
+      "name": "Earth Tiger",
+      "items": {
+        "Water Vampirism": {
+          "name": "Water Vampirism"
+        }
+      }
+    },
+    "Evil Soul": {
+      "name": "Evil Soul",
+      "items": {
+        "Evil Whispers": {
+          "name": "Evil Whispers"
+        }
+      }
+    },
+    "Factory": {
+      "name": "Factory",
+      "items": {
+        "Magical Factory": {
+          "name": "Magical Factory"
+        }
+      }
+    },
+    "False Egg": {
+      "name": "False Egg",
+      "items": {
+        "Egg-like": {
+          "name": "Egg-like"
+        }
+      }
+    },
+    "Foxphorous": {
+      "name": "Foxphorous",
+      "items": {
+        "Flames of Envy": {
+          "name": "Flames of Envy"
+        }
+      }
+    },
+    "Frozen Statue": {
+      "name": "Frozen Statue",
+      "items": {
+        "Magical Ice Storm": {
+          "name": "Magical Ice Storm"
+        }
+      }
+    },
+    "Garden Tortoise": {
+      "name": "Garden Tortoise",
+      "items": {
+        "Herb Treasure Trove": {
+          "name": "Herb Treasure Trove"
+        }
+      }
+    },
+    "Ghost Beast": {
+      "name": "Ghost Beast",
+      "items": {
+        "Angry Riot": {
+          "name": "Angry Riot"
+        }
+      }
+    },
+    "Giant Ant": {
+      "name": "Giant Ant"
+    },
+    "Gobroach": {
+      "name": "Gobroach",
+      "items": {
+        "Double Attack": {
+          "name": "Double Attack"
+        }
+      }
+    },
+    "Griffon": {
+      "name": "Griffon",
+      "items": {
+        "Double Attack": {
+          "name": "Double Attack"
+        }
+      }
+    },
+    "Halloween March": {
+      "name": "Halloween March",
+      "items": {
+        "Night of 100 Demons": {
+          "name": "Night of 100 Demons"
+        }
+      }
+    },
+    "Haniwa Golem": {
+      "name": "Haniwa Golem",
+      "items": {
+        "Double Attack": {
+          "name": "Double Attack"
+        }
+      }
+    },
+    "Hellhound": {
+      "name": "Hellhound",
+      "items": {
+        "Double Attack": {
+          "name": "Double Attack"
+        }
+      }
+    },
+    "High Roadrunner": {
+      "name": "High Roadrunner"
+    },
+    "High-level Bandit": {
+      "name": "High-level Bandit"
+    },
+    "High-level Dragon": {
+      "name": "High-level Dragon",
+      "items": {
+        "Mother Nature's Rampage": {
+          "name": "Mother Nature's Rampage"
+        }
+      }
+    },
+    "High-level Magician": {
+      "name": "High-level Magician"
+    },
+    "Hobneko-Goblin": {
+      "name": "Hobneko-Goblin",
+      "items": {
+        "Cat People": {
+          "name": "Cat People"
+        }
+      }
+    },
+    "Hoodlum": {
+      "name": "Hoodlum"
+    },
+    "Hungry Mole": {
+      "name": "Hungry Mole",
+      "items": {
+        "Burrow": {
+          "name": "Burrow"
+        }
+      }
+    },
+    "Kamaitachi (Sickle Weasel)": {
+      "name": "Kamaitachi (Sickle Weasel)",
+      "items": {
+        "Kamaitachi": {
+          "name": "Kamaitachi"
+        }
+      }
+    },
+    "Knight": {
+      "name": "Knight"
+    },
+    "Koneko-Goblin": {
+      "name": "Koneko-Goblin",
+      "items": {
+        "Cat People": {
+          "name": "Cat People"
+        }
+      }
+    },
+    "Lady Saucer": {
+      "name": "Lady Saucer",
+      "items": {
+        "9 Saucers": {
+          "name": "9 Saucers"
+        }
+      }
+    },
+    "Leemee Alone": {
+      "name": "Leemee Alone"
+    },
+    "Lich": {
+      "name": "Lich",
+      "items": {
+        "Magician of Hades": {
+          "name": "Magician of Hades"
+        }
+      }
+    },
+    "Lightstalk": {
+      "name": "Lightstalk",
+      "items": {
+        "Laser Beam": {
+          "name": "Laser Beam"
+        }
+      }
+    },
+    "Low-level Bandit": {
+      "name": "Low-level Bandit"
+    },
+    "Low-level Dragon": {
+      "name": "Low-level Dragon",
+      "items": {
+        "Mother Nature's Rampage": {
+          "name": "Mother Nature's Rampage"
+        }
+      }
+    },
+    "Loyal Dog": {
+      "name": "Loyal Dog",
+      "items": {
+        "Bond": {
+          "name": "Bond"
+        }
+      }
+    },
+    "Magic Hand": {
+      "name": "Magic Hand"
+    },
+    "Maximillion Kabuto": {
+      "name": "Maximillion Kabuto"
+    },
+    "Meta Gnoll": {
+      "name": "Meta Gnoll",
+      "items": {
+        "Demon Liquor": {
+          "name": "Demon Liquor"
+        }
+      }
+    },
+    "Meteoric Iron": {
+      "name": "Meteoric Iron",
+      "items": {
+        "Star's Blessing": {
+          "name": "Star's Blessing"
+        }
+      }
+    },
+    "Mid-level Dragon": {
+      "name": "Mid-level Dragon",
+      "items": {
+        "Mother Nature's Rampage": {
+          "name": "Mother Nature's Rampage"
+        }
+      }
+    },
+    "Mid-level Magician": {
+      "name": "Mid-level Magician"
+    },
+    "Militia": {
+      "name": "Militia"
+    },
+    "Milk Maid": {
+      "name": "Milk Maid",
+      "items": {
+        "Wishcow": {
+          "name": "Wishcow"
+        }
+      }
+    },
+    "Mimic Hut": {
+      "name": "Mimic Hut",
+      "items": {
+        "Thoughtless Humans": {
+          "name": "Thoughtless Humans"
+        }
+      }
+    },
+    "Moai": {
+      "name": "Moai",
+      "items": {
+        "Stoneheart": {
+          "name": "Stoneheart"
+        }
+      }
+    },
+    "Mob Beast": {
+      "name": "Mob Beast"
+    },
+    "Mummy": {
+      "name": "Mummy",
+      "items": {
+        "Cursed Palm": {
+          "name": "Cursed Palm"
+        }
+      }
+    },
+    "Myconid": {
+      "name": "Myconid"
+    },
+    "Napalm Palm": {
+      "name": "Napalm Palm",
+      "items": {
+        "Seed Shooter": {
+          "name": "Seed Shooter"
+        }
+      }
+    },
+    "Neko-Goblin": {
+      "name": "Neko-Goblin",
+      "items": {
+        "Cat People": {
+          "name": "Cat People"
+        }
+      }
+    },
+    "Parasite Eggplant": {
+      "name": "Parasite Eggplant",
+      "items": {
+        "Parasite": {
+          "name": "Parasite"
+        }
+      }
+    },
+    "Pegasus": {
+      "name": "Pegasus"
+    },
+    "Petrified Fossil": {
+      "name": "Petrified Fossil",
+      "items": {
+        "Double Attack": {
+          "name": "Double Attack"
+        }
+      }
+    },
+    "Plantimal": {
+      "name": "Plantimal"
+    },
+    "Poison Toad": {
+      "name": "Poison Toad",
+      "items": {
+        "Change to Poison": {
+          "name": "Change to Poison"
+        }
+      }
+    },
+    "PseudoParasol": {
+      "name": "PseudoParasol",
+      "items": {
+        "Inner Prison": {
+          "name": "Inner Prison"
+        }
+      }
+    },
+    "Radioactive Gobroach": {
+      "name": "Radioactive Gobroach",
+      "items": {
+        "Nuclear Summer": {
+          "name": "Nuclear Summer"
+        }
+      }
+    },
+    "Red Demon": {
+      "name": "Red Demon",
+      "items": {
+        "Berserk Spirit": {
+          "name": "Berserk Spirit"
+        }
+      }
+    },
+    "Riding Egg": {
+      "name": "Riding Egg",
+      "items": {
+        "Travelers' Blessing": {
+          "name": "Travelers' Blessing"
+        }
+      }
+    },
+    "Rock Eater": {
+      "name": "Rock Eater"
+    },
+    "Running Egg": {
+      "name": "Running Egg",
+      "items": {
+        "Travelers' Blessing": {
+          "name": "Travelers' Blessing"
+        }
+      }
+    },
+    "Skeleton": {
+      "name": "Skeleton"
+    },
+    "Sky Gobroach": {
+      "name": "Sky Gobroach",
+      "items": {
+        "Wing Beat": {
+          "name": "Wing Beat"
+        }
+      }
+    },
+    "Slime": {
+      "name": "Slime",
+      "items": {
+        "Slimy Body": {
+          "name": "Slimy Body"
+        }
+      }
+    },
+    "Speckled Bee": {
+      "name": "Speckled Bee",
+      "items": {
+        "Poison Stinger": {
+          "name": "Poison Stinger"
+        }
+      }
+    },
+    "Symphonic Crystal": {
+      "name": "Symphonic Crystal",
+      "items": {
+        "Music of the Earth": {
+          "name": "Music of the Earth"
+        }
+      }
+    },
+    "Thousandbones": {
+      "name": "Thousandbones",
+      "items": {
+        "Double Attack": {
+          "name": "Double Attack"
+        }
+      }
+    },
+    "Toy Soldier": {
+      "name": "Toy Soldier"
+    },
+    "Tumbling Nest": {
+      "name": "Tumbling Nest",
+      "items": {
+        "Rolling Attack": {
+          "name": "Rolling Attack"
+        }
+      }
+    },
+    "Tyrant Rose": {
+      "name": "Tyrant Rose",
+      "items": {
+        "Vampirism": {
+          "name": "Vampirism"
+        }
+      }
+    },
+    "Unicorn": {
+      "name": "Unicorn",
+      "items": {
+        "Healing Horn": {
+          "name": "Healing Horn"
+        }
+      }
+    },
+    "Vampire": {
+      "name": "Vampire",
+      "items": {
+        "Undead Aristocracy": {
+          "name": "Undead Aristocracy"
+        }
+      }
+    },
+    "Walking Egg": {
+      "name": "Walking Egg",
+      "items": {
+        "Travelers' Blessing": {
+          "name": "Travelers' Blessing"
+        }
+      }
+    },
+    "Zombie": {
+      "name": "Zombie"
+    },
+    "Zordfish": {
+      "name": "Zordfish",
+      "items": {
+        "Cut in 2": {
+          "name": "Cut in 2"
+        }
+      }
+    }
+  }
+}

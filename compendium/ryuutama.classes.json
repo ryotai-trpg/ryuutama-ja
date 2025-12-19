@@ -1,0 +1,92 @@
+{
+  "label": "クラス",
+  "folders": {
+    "Artisan": "クラフト",
+    "Farmer": "ファーマー",
+    "Healer": "ヒーラー",
+    "Hunter": "ハンター",
+    "Merchant": "マーチャント",
+    "Minstrel": "ミンストレル",
+    "Noble": "ノーブル"
+  },
+  "entries": {
+    "Animal Owner": {
+      "name": "Animal Owner"
+    },
+    "Animal Tracking": {
+      "name": "Animal Tracking"
+    },
+    "Artisan": {
+      "name": "クラフト"
+    },
+    "Crafting": {
+      "name": "Crafting"
+    },
+    "Etiquette": {
+      "name": "Etiquette"
+    },
+    "Farmer": {
+      "name": "ファーマー"
+    },
+    "First Aid": {
+      "name": "First Aid"
+    },
+    "Healer": {
+      "name": "ヒーラー"
+    },
+    "Healing": {
+      "name": "Healing"
+    },
+    "Herb Gathering": {
+      "name": "Herb Gathering"
+    },
+    "Hunter": {
+      "name": "ハンター"
+    },
+    "Hunting": {
+      "name": "Hunting"
+    },
+    "Knowledge of Tradition": {
+      "name": "伝承知識"
+    },
+    "Merchant": {
+      "name": "マーチャント"
+    },
+    "Minstrel": {
+      "name": "ミンストレル"
+    },
+    "Music": {
+      "name": "音楽"
+    },
+    "Noble": {
+      "name": "ノーブル"
+    },
+    "Refined Education": {
+      "name": "Refined Education"
+    },
+    "Repair": {
+      "name": "Repair"
+    },
+    "Robust": {
+      "name": "Robust"
+    },
+    "Side-Job": {
+      "name": "Side-Job"
+    },
+    "Trader": {
+      "name": "Trader"
+    },
+    "Trapping": {
+      "name": "Trapping"
+    },
+    "Weapon Grace": {
+      "name": "Weapon Grace"
+    },
+    "Well-Spoken": {
+      "name": "Well-Spoken"
+    },
+    "Well-Traveled": {
+      "name": "旅慣れ"
+    }
+  }
+}

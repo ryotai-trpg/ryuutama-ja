@@ -1,0 +1,20 @@
+{
+  "label": "表",
+  "folders": {},
+  "entries": {
+    "Seven Fortune Frigate Class Blessing": {
+      "name": "Seven Fortune Frigate Class Blessing",
+      "description": "",
+      "results": {
+        "1-1": "<p>Merchant</p>",
+        "2-2": "<p>Farmer</p>",
+        "3-3": "<p>Minstrel</p>",
+        "4-4": "<p>Hunter</p>",
+        "5-5": "<p>Artisan</p>",
+        "6-6": "<p>Healer</p>",
+        "7-7": "<p>Noble</p>",
+        "8-8": "<p>All Classes</p>"
+      }
+    }
+  }
+}

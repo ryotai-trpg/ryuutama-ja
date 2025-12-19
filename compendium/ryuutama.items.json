@@ -1,0 +1,156 @@
+{
+  "label": "アイテム",
+  "folders": {
+    "Accessories": "アクセサリ",
+    "Armor": "鎧",
+    "Capes": "マント",
+    "Enhance Type": "エンハンス系",
+    "Hats": "帽子",
+    "Healing Herbs": "ヒーリングハーブ",
+    "Mental Type": "マインド系",
+    "Physical Type": "フィジカル系",
+    "Shields": "盾",
+    "Shoes": "靴",
+    "Staffs": "杖",
+    "Traveling Gear": "旅装",
+    "Weapons": "武器",
+    "Weapons & Armor": "武器・防具"
+  },
+  "entries": {
+    "Accessory": {
+      "name": "Accessory"
+    },
+    "Axe": {
+      "name": "Axe"
+    },
+    "Barrierwood Stalk": {
+      "name": "Barrierwood Stalk"
+    },
+    "Black Temple Melon": {
+      "name": "Black Temple Melon"
+    },
+    "Blade": {
+      "name": "Blade"
+    },
+    "Bow": {
+      "name": "Bow"
+    },
+    "Camo Cape": {
+      "name": "Camo Cape"
+    },
+    "Cap": {
+      "name": "Cap"
+    },
+    "Churchbell Dayflower": {
+      "name": "Churchbell Dayflower"
+    },
+    "Climbing Shoes": {
+      "name": "Climbing Shoes"
+    },
+    "Clothes": {
+      "name": "Clothes"
+    },
+    "Crowned Morning Glory": {
+      "name": "Crowned Morning Glory"
+    },
+    "Daybreak Crimsonflower": {
+      "name": "Daybreak Crimsonflower"
+    },
+    "Demon Lacquer": {
+      "name": "Demon Lacquer"
+    },
+    "Fire Cape": {
+      "name": "Fire Cape"
+    },
+    "Firefly Darkpouch": {
+      "name": "Firefly Darkpouch"
+    },
+    "Giant's Palm": {
+      "name": "Giant's Palm"
+    },
+    "Goggles": {
+      "name": "Goggles"
+    },
+    "Heavy Armor": {
+      "name": "Heavy Armor"
+    },
+    "Heavy Shield": {
+      "name": "Heavy Shield"
+    },
+    "Hiking Staff": {
+      "name": "Hiking Staff"
+    },
+    "Jungle Boots": {
+      "name": "Jungle Boots"
+    },
+    "Kingmilk Salve": {
+      "name": "Kingmilk Salve"
+    },
+    "Light Armor": {
+      "name": "Light Armor"
+    },
+    "Light Blade": {
+      "name": "Light Blade"
+    },
+    "Light Shield": {
+      "name": "Light Shield"
+    },
+    "Medium Armor": {
+      "name": "Medium Armor"
+    },
+    "Moonlight Snowgrass": {
+      "name": "Moonlight Snowgrass"
+    },
+    "Mud Boots": {
+      "name": "Mud Boots"
+    },
+    "Polearm": {
+      "name": "Polearm"
+    },
+    "Rain Boots": {
+      "name": "Rain Boots"
+    },
+    "Raincoat": {
+      "name": "Raincoat"
+    },
+    "Sand Hood": {
+      "name": "Sand Hood"
+    },
+    "Snow Boots": {
+      "name": "Snow Boots"
+    },
+    "Snow Staff": {
+      "name": "Snow Staff"
+    },
+    "Sun Cape": {
+      "name": "Sun Cape"
+    },
+    "Sun Hat": {
+      "name": "Sun Hat"
+    },
+    "Sunset Hime Apple": {
+      "name": "Sunset Hime Apple"
+    },
+    "Walking Shoes": {
+      "name": "Walking Shoes"
+    },
+    "Walking Stick": {
+      "name": "Walking Stick"
+    },
+    "Warm Cape": {
+      "name": "Warm Cape"
+    },
+    "White Night Chrysanthemum": {
+      "name": "White Night Chrysanthemum"
+    },
+    "Windbreaker": {
+      "name": "Windbreaker"
+    },
+    "Windcrying Tulip": {
+      "name": "Windcrying Tulip"
+    },
+    "Woolen Hat": {
+      "name": "Woolen Hat"
+    }
+  }
+}

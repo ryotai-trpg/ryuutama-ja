@@ -1,0 +1,241 @@
+{
+  "label": "魔法",
+  "folders": {
+    "Fall Magic": "秋魔法",
+    "High Level": "上級",
+    "Incantation Magic": "呪文魔法",
+    "Low Level": "初級",
+    "Mid Level": "中級",
+    "Seasonal Magic": "季節魔法",
+    "Spring Magic": "春魔法",
+    "Summer Magic": "夏魔法",
+    "Winter Magic": "冬魔法"
+  },
+  "entries": {
+    "A Little Beauty": {
+      "name": "A Little Beauty"
+    },
+    "Absolute Zero Clock": {
+      "name": "Absolute Zero Clock"
+    },
+    "Alert Bell Alarm": {
+      "name": "Alert Bell Alarm"
+    },
+    "Animal Tamer": {
+      "name": "Animal Tamer"
+    },
+    "Anywhere Cottage": {
+      "name": "Anywhere Cottage"
+    },
+    "Arrow Compass": {
+      "name": "Arrow Compass"
+    },
+    "Attack of the Killer Object": {
+      "name": "Attack of the Killer Object"
+    },
+    "Autumn Sky": {
+      "name": "Autumn Sky"
+    },
+    "Autumn's Dusk": {
+      "name": "Autumn's Dusk"
+    },
+    "Be Brave": {
+      "name": "Be Brave"
+    },
+    "Bloodbath Blades": {
+      "name": "Bloodbath Blades"
+    },
+    "Briar Nonno": {
+      "name": "Briar Nonno"
+    },
+    "Call Squall Code": {
+      "name": "Call Squall Code"
+    },
+    "Candy Ice Cube": {
+      "name": "Candy Ice Cube"
+    },
+    "Cat's Drive": {
+      "name": "Cat's Drive"
+    },
+    "Catch an Evil Wind": {
+      "name": "Catch an Evil Wind"
+    },
+    "Chocolate Cosmos": {
+      "name": "Chocolate Cosmos"
+    },
+    "Cool Masquerade": {
+      "name": "Cool Masquerade"
+    },
+    "Cure Plus Plus": {
+      "name": "Cure Plus Plus"
+    },
+    "Cure Plus XL": {
+      "name": "Cure Plus XL"
+    },
+    "Cure Touch": {
+      "name": "Cure Touch"
+    },
+    "Cyclone": {
+      "name": "Cyclone"
+    },
+    "Detect Loveheart": {
+      "name": "Detect Loveheart"
+    },
+    "Dragon Banquet": {
+      "name": "Dragon Banquet"
+    },
+    "Dragon Fly": {
+      "name": "Dragon Fly"
+    },
+    "Dragon Sign": {
+      "name": "Dragon Sign"
+    },
+    "Dragonica, Open!": {
+      "name": "Dragonica, Open!"
+    },
+    "Elfwish": {
+      "name": "Elfwish"
+    },
+    "Emina Nonno": {
+      "name": "Emina Nonno"
+    },
+    "Enhanced Red Hand": {
+      "name": "Enhanced Red Hand"
+    },
+    "Fallen Leaves": {
+      "name": "Fallen Leaves"
+    },
+    "Grateful Scarecrow": {
+      "name": "Grateful Scarecrow"
+    },
+    "Grave Glacier": {
+      "name": "Grave Glacier"
+    },
+    "Harvest Moon": {
+      "name": "Harvest Moon"
+    },
+    "Hayabusa": {
+      "name": "Hayabusa"
+    },
+    "Icesword of Desire": {
+      "name": "Icesword of Desire"
+    },
+    "Kaguya's Leylance": {
+      "name": "Kaguya's Leylance"
+    },
+    "Knights of Cleaning": {
+      "name": "Knights of Cleaning"
+    },
+    "Koro-pok-kuru Cute Leaf": {
+      "name": "Koro-pok-kuru Cute Leaf"
+    },
+    "Lie": {
+      "name": "Lie"
+    },
+    "Lightning Bug Net": {
+      "name": "Lightning Bug Net"
+    },
+    "Luck Luck Luck": {
+      "name": "Luck Luck Luck"
+    },
+    "Magematik Shield": {
+      "name": "Magematik Shield"
+    },
+    "Magic Jam Bottle": {
+      "name": "Magic Jam Bottle"
+    },
+    "Magical Kotatsu & Mikan": {
+      "name": "Magical Kotatsu & Mikan"
+    },
+    "Mignon Bivouac": {
+      "name": "Mignon Bivouac"
+    },
+    "Min-Min Cicada Chorus": {
+      "name": "Min-Min Cicada Chorus"
+    },
+    "Otome Tears": {
+      "name": "Otome Tears"
+    },
+    "Pirika Crackle-Static": {
+      "name": "Pirika Crackle-Static"
+    },
+    "Pure Crystalight": {
+      "name": "Pure Crystalight"
+    },
+    "Rainbow Drop Bridge": {
+      "name": "Rainbow Drop Bridge"
+    },
+    "Remove Touch": {
+      "name": "Remove Touch"
+    },
+    "Replica": {
+      "name": "Replica"
+    },
+    "Resurrection Kiss": {
+      "name": "Resurrection Kiss"
+    },
+    "Rin-Rin Relaxing Orchestra": {
+      "name": "Rin-Rin Relaxing Orchestra"
+    },
+    "Rose Fever Scatter": {
+      "name": "Rose Fever Scatter"
+    },
+    "Round Reflection": {
+      "name": "Round Reflection"
+    },
+    "Safety Zero": {
+      "name": "Safety Zero"
+    },
+    "Scarlet Passion": {
+      "name": "Scarlet Passion"
+    },
+    "Seven Fortune Frigate": {
+      "name": "Seven Fortune Frigate"
+    },
+    "Shooting Star": {
+      "name": "Shooting Star"
+    },
+    "Snowball Storm": {
+      "name": "Snowball Storm"
+    },
+    "Spirit of Obon": {
+      "name": "Spirit of Obon"
+    },
+    "Spring's Daybreak": {
+      "name": "Spring's Daybreak"
+    },
+    "Sprout": {
+      "name": "Sprout"
+    },
+    "Summer's Midnight": {
+      "name": "Summer's Midnight"
+    },
+    "Tanabata's Wish": {
+      "name": "Tanabata's Wish"
+    },
+    "Tastegood Taste": {
+      "name": "Tastegood Taste"
+    },
+    "The Illness of May": {
+      "name": "The Illness of May"
+    },
+    "Type Wild": {
+      "name": "Type Wild"
+    },
+    "Vacation Vitality": {
+      "name": "Vacation Vitality"
+    },
+    "Wake Up and Stand Up": {
+      "name": "Wake Up and Stand Up"
+    },
+    "War Metafield": {
+      "name": "War Metafield"
+    },
+    "Winter Sleep": {
+      "name": "Winter Sleep"
+    },
+    "Winter's Early Morning": {
+      "name": "Winter's Early Morning"
+    }
+  }
+}
