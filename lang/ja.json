@@ -132,9 +132,9 @@
       "rollAttack": "攻撃をロール",
       "rollCheck": "チェックをロール",
       "condition": "コンディション",
-      "capacityPenalty": "{penalty} penalty on all checks",
-      "statusImmune": "Immune",
-      "statusSuppressed": "Suppressed ({strength})",
+      "capacityPenalty": "すべてのチェックに{penalty}のペナルティ",
+      "statusImmune": "耐性",
+      "statusSuppressed": "抑制中 ({strength})",
       "armor": "防具",
       "physical": "物理的",
       "magical": "魔法的",
@@ -146,25 +146,25 @@
     },
     "CREATURE": {
       "FIELDS": {
-        "condition.immunities.label": "Status Immunities",
-        "condition.shape.high.hint": "This ability has its die increased by 1 size (to a maximum of 12) when the actor's Condition is 10 or higher.",
-        "condition.shape.high.label": "Tip-Top Shape",
+        "condition.immunities.label": "状態異常への耐性",
+        "condition.shape.high.hint": "この能力は、キャラクターのコンディションが10以上のとき、ダイスサイズが1つ大きくなる（最大12まで）。",
+        "condition.shape.high.label": "絶好調",
         "condition.value.label": "現在コンディション",
         "defense.armor.label": "基本防護点",
         "defense.modifiers.magical.label": "魔法的",
         "defense.modifiers.physical.label": "物理的",
-        "resources.mental.bonuses.flat.hint": "This bonus is added to the maximum MP after all other modifiers.",
+        "resources.mental.bonuses.flat.hint": "このボーナスは、他のすべての修正の後に最大MPに加算されます。",
         "resources.mental.bonuses.flat.label": "全般ボーナス",
-        "resources.mental.bonuses.level.hint": "This bonus is added to the maximum MP for every level the actor has attained.",
+        "resources.mental.bonuses.level.hint": "このボーナスは、キャラクターが到達したレベルごとに最大MPに加算されます。",
         "resources.mental.bonuses.level.label": "毎レベルボーナス",
-        "resources.mental.max.hint": "The base MP maximum prior to any modifiers.",
+        "resources.mental.max.hint": "修正前の基本MP最大値。",
         "resources.mental.max.label": "基本最大値",
         "resources.mental.spent.label": "消費",
-        "resources.stamina.bonuses.flat.hint": "This bonus is added to the maximum HP after all other modifiers.",
+        "resources.stamina.bonuses.flat.hint": "このボーナスは、他のすべての修正の後に最大HPに加算されます。",
         "resources.stamina.bonuses.flat.label": "全般ボーナス",
-        "resources.stamina.bonuses.level.hint": "This bonus is added to the maximum HP for every level the actor has attained.",
+        "resources.stamina.bonuses.level.hint": "このボーナスは、キャラクターが到達したレベルごとに最大HPに加算されます。",
         "resources.stamina.bonuses.level.label": "毎レベルボーナス",
-        "resources.stamina.max.hint": "The base HP maximum prior to any modifiers.",
+        "resources.stamina.max.hint": "修正前の基本HP最大値。",
         "resources.stamina.max.label": "基本最大値",
         "resources.stamina.spent.label": "消費"
       }
@@ -210,9 +210,9 @@
         "technical": "テクニックタイプ"
       },
       "abilities": "能力",
-      "conditionShapeOutOfShape": "Out of Shape",
+      "conditionShapeOutOfShape": "絶不調",
       "conditionShapeSelectAbility": "能力を選択",
-      "shape": "Shape",
+      "shape": "体調",
       "skillSectionLabel": "{name}スキル",
       "otherSkills": "その他のスキル"
     },
@@ -242,7 +242,7 @@
     "DEFENSE": {
       "title": "防御設定: {name}",
       "modifiers": "ダメージ修正",
-      "modifiersHint": "Modifiers are added to any damage this actor will receive."
+      "modifiersHint": "修正値は、このキャラクターが受けるすべてのダメージに加算されます。"
     },
     "JOURNEY": {
       "TYPES": {
@@ -309,15 +309,15 @@
     "EFFECT": {
       "STATUS": {
         "FIELDS": {
-          "strength.bypass.hint": "Whether this status effect applies its changes regardless of the Actor's Condition.",
+          "strength.bypass.hint": "この状態異常が、キャラクターのコンディションに関係なく変更を適用するかどうか。",
           "strength.bypass.label": "バイパス",
-          "strength.value.hint": "The strength of the status effect determines how likely a character is to succumb to it.",
+          "strength.value.hint": "状態異常の強度は、キャラクターがそれにどのくらいかかり易いかを決定します。",
           "strength.value.label": "強度"
         },
         "HUD_APPLY": {
           "title": "強度設定"
         },
-        "noActors": "No controlled tokens' actors were valid for application of this status."
+        "noActors": "操作中コマのキャラクターで、この状態異常を適用できる有効なものはありませんでした。"
       },
       "EXPIRATION": {
         "combatEnd": "戦闘終了時"
@@ -366,12 +366,12 @@
       "details": "詳細",
       "disabledEffects": "無効",
       "durability": "耐久度 ({value}/{max})",
-      "identifierError": "Invalid identifier.",
+      "identifierError": "無効な識別子です。",
 
       "ANIMAL": {
         "FIELDS": {
-          "capacity.max.label": "Carrying Capacity",
-          "capacity.riders.label": "Max Riders",
+          "capacity.max.label": "運搬能力",
+          "capacity.riders.label": "最大乗員数",
           "category.value.label": "動物タイプ",
           "price.value.label": "価格 (G)"
         },
@@ -400,19 +400,19 @@
       "CLASS": {
         "FIELDS": {
           "identifier.label": "識別子",
-          "identifier.hint": "A unique identifier for this class item. Two items with the same identifier are, for all intents and purposes, considered to be the same item.",
+          "identifier.hint": "このクラスアイテムの一意の識別子。同じ識別子を持つ2つのアイテムは、実質的に同じアイテムと見なされます。",
           "skills.label": "スキル",
-          "skills.hint": "Enter uuids of Skill items that will be granted when this class is chosen."
+          "skills.hint": "このクラスが選択されたときに付与されるスキルアイテムのUUIDを入力してください。"
         },
         "skills": "スキル",
-        "creationWarning": "A class item can only be created on an actor via advancement."
+        "creationWarning": "クラスアイテムは、成長によってのみキャラクターに作成できます。"
       },
 
       "CONTAINER": {
         "FIELDS": {
-          "capacity.max.label": "Can Hold"
+          "capacity.max.label": "保持可能数"
         },
-        "capacity": "Capacity"
+        "capacity": "容量"
       },
 
       "HERB": {
@@ -445,7 +445,7 @@
       "SKILL": {
         "FIELDS": {
           "identifier.label": "識別子",
-          "identifier.hint": "A unique identifier for this skill item. Two items with the same identifier are, for all intents and purposes, considered to be the same item."
+          "identifier.hint": "このスキルアイテムの一意の識別子。同じ識別子を持つ2つのアイテムは、実質的に同じアイテムと見なされます。"
         }
       },
 
@@ -496,10 +496,10 @@
         },
         "activation": "発動",
         "configuration": "魔法設定",
-        "costLabel": "{mp} MP",
+        "costLabel": "{mp}MP",
         "duration": "効果",
         "durationLabel": "{units} {type}",
-        "specialDuration": "Special duration",
+        "specialDuration": "特殊な効果時間",
         "targetPlaceholder": "例）1人",
         "timing": "魔法タイミング"
       },
@@ -534,7 +534,7 @@
     "GEAR": {
       "FIELDS": {
         "gear.custom.label": "条件",
-        "gear.custom.hint": "When the check bonus from this item applies."
+        "gear.custom.hint": "このアイテムのチェックボーナスが適用される条件。"
       },
       "checkBonuses": "チェックボーナス"
     },
@@ -591,18 +591,18 @@
           "FIELDS": {
             "choice.chosen.terrain.label": "地形タイプ",
             "choice.chosen.weather.label": "天候パターン",
-            "choice.type.label": "Subtype"
+            "choice.type.label": "サブタイプ"
           },
           "optionTerrain": "地形",
           "optionWeather": "天候",
-          "hint": "Choose 1 from the twenty-two types of terrain and weather patterns. You gain a +2 bonus to any rolls involving that terrain or weather."
+          "hint": "22種類の地形と天候パターンから1つを選択してください。その地形や天候に関連するすべてのロールに+2のボーナスを得ます。"
         },
 
         "INCREASE": {
           "FIELDS": {
             "choice.chosen.label": "選択した能力"
           },
-          "hint": "Every even level, you can choose one ability from [STR], [DEX], [INT], and [SPI] to increase by 1 die size (to a maximum of d12)."
+          "hint": "偶数レベルごとに、[体力]、[敏捷]、[知力]、[精神]から1つの能力を選択し、ダイスサイズを1つ大きくできます（最大d12まで）。"
         },
 
         "RESOURCE": {
@@ -610,7 +610,7 @@
             "choice.chosen.stamina.label": "HP",
             "choice.chosen.mental.label": "MP"
           },
-          "hint": "Each level, you gain three points to divide between HP and MP."
+          "hint": "各レベルで、HPとMPに割り振る3点を獲得します。"
         },
 
         "STATS": {
@@ -624,29 +624,29 @@
           "average": "平均型（6・6・6・6）",
           "standard": "標準型（4・6・6・8）",
           "specialized": "特化型（4・4・8・8）",
-          "hint": "Choose your starting ability scores from one of the three sets, arranged the way you prefer between the four abilities."
+          "hint": "3つのセットから1つを選択し、4つの能力値に好きなように割り振って、初期能力値を決定してください。"
         },
 
         "STATUS": {
           "FIELDS": {
             "choice.chosen.label": "選択した状態異常"
           },
-          "hint": "Choose one of the six status effects. You are immune to that effect from now on."
+          "hint": "6つの状態異常から1つを選択してください。これ以降、その状態異常にはかからなくなります。"
         },
 
         "TYPE": {
           "FIELDS": {
             "choice.chosen.label": "選択したタイプ",
-            "choice.magic.label": "Seasonal Magic"
+            "choice.magic.label": "季節魔法"
           },
-          "hint": "Choose one of the three character types. If you choose one that you already have, the abilities are cumulative."
+          "hint": "3つのキャラクタータイプから1つを選択してください。既に持っているタイプを選択した場合、能力は累積されます。"
         },
 
         "WEAPON": {
           "FIELDS": {
             "choice.chosen.label": "選択した武器"
           },
-          "hint": "Choose a weapon type to master. Making an attack with a weapon type that you have not mastered incurs a 1 HP penalty with each attack."
+          "hint": "習得する武器タイプを選択してください。習得していない武器タイプで攻撃を行うと、各攻撃ごとに1HPのペナルティが発生します。"
         }
       }
     },
@@ -671,27 +671,27 @@
         "condition": "コンディション・チェック",
         "damage": "ダメージ・チェック",
         "initiative": "イニシアティブ・チェック",
-        "journey": "Journey Check",
-        "magic": "Magic Check"
+        "journey": "旅歩きチェック",
+        "magic": "魔法チェック"
       },
       "abilities": "能力",
       "concentration": "集中",
-      "conditionRemoveStatuses": "Remove Statuses",
-      "conditionRemoveStatusesHint": "After updating your condition, remove status effects that no longer apply?",
-      "conditionUpdateScore": "Update Condition",
+      "conditionRemoveStatuses": "状態異常を削除",
+      "conditionRemoveStatusesHint": "コンディションを更新した後、適用されなくなった状態異常を削除しますか？",
+      "conditionUpdateScore": "コンディションを更新",
       "consumeFumble": "1ゾロポイント消費",
       "consumeMental": "MP消費",
       "consumeStamina": "耐久度消費",
       "critical": "クリティカル",
-      "magic": "Magic",
+      "magic": "魔法",
       "magicConsumeMental": "MP消費",
-      "magicConsumeMentalHint": "The spell requires {mp} MP to cast.",
+      "magicConsumeMentalHint": "この魔法を発動するには{mp}MPが必要です。",
       "messageFlavor": "{type}",
       "messageFlavorAbilities": "【{abilities}】{type}",
-      "requestRoll": "Request Roll",
+      "requestRoll": "ロールを要求",
       "situationalBonus": "状況ボーナス",
       "title": "{type}設定: {name}",
-      "unmasteredWeaponHint": "An accuracy check with an unmastered weapon costs 1 HP.",
+      "unmasteredWeaponHint": "習得していない武器での命中チェックには1HPのコストがかかります。",
       "weaponBroken": "{weapon} (Broken)"
     },
 
@@ -699,9 +699,9 @@
       "CURRENT_HABITAT": {
         "terrain": "地形",
         "weather": "天候",
-        "title": "Configure Current Habitat",
-        "current": "Current Habitat",
-        "targetNumber": "Target Number: {number}"
+        "title": "現在の地形・天候を設定",
+        "current": "現在の地形・天候",
+        "targetNumber": "目標値: {number}"
       }
     },
 
