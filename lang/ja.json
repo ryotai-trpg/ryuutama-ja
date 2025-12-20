@@ -661,9 +661,9 @@
 
     "ROLL": {
       "WARNING": {
-        "fumblesUnavailable": "{name} does not have any Fumble Points available.",
-        "mentalUnavailable": "{name} does not have any MP available.",
-        "staminaUnavailable": "{name} does not have any HP available."
+        "fumblesUnavailable": "{name}は1ゾロポイントがありません。",
+        "mentalUnavailable": "{name}はMPがありません。",
+        "staminaUnavailable": "{name}はHPがありません。"
       },
       "TYPES": {
         "accuracy": "命中チェック",
