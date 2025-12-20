@@ -11,40 +11,40 @@
   },
   "entries": {
     "Animal Owner": {
-      "name": "Animal Owner"
+      "name": "動物飼い"
     },
     "Animal Tracking": {
-      "name": "Animal Tracking"
+      "name": "動物探し"
     },
     "Artisan": {
       "name": "クラフト"
     },
     "Crafting": {
-      "name": "Crafting"
+      "name": "物作り"
     },
     "Etiquette": {
-      "name": "Etiquette"
+      "name": "礼儀作法"
     },
     "Farmer": {
       "name": "ファーマー"
     },
     "First Aid": {
-      "name": "First Aid"
+      "name": "応急処置"
     },
     "Healer": {
       "name": "ヒーラー"
     },
     "Healing": {
-      "name": "Healing"
+      "name": "治療"
     },
     "Herb Gathering": {
-      "name": "Herb Gathering"
+      "name": "薬草採り"
     },
     "Hunter": {
       "name": "ハンター"
     },
     "Hunting": {
-      "name": "Hunting"
+      "name": "狩猟"
     },
     "Knowledge of Tradition": {
       "name": "伝承知識"
@@ -62,28 +62,28 @@
       "name": "ノーブル"
     },
     "Refined Education": {
-      "name": "Refined Education"
+      "name": "教養知識"
     },
     "Repair": {
-      "name": "Repair"
+      "name": "修理"
     },
     "Robust": {
-      "name": "Robust"
+      "name": "頑強"
     },
     "Side-Job": {
-      "name": "Side-Job"
+      "name": "内職"
     },
     "Trader": {
-      "name": "Trader"
+      "name": "春夏冬"
     },
     "Trapping": {
-      "name": "Trapping"
+      "name": "材料加工"
     },
     "Weapon Grace": {
-      "name": "Weapon Grace"
+      "name": "武の嗜み"
     },
     "Well-Spoken": {
-      "name": "Well-Spoken"
+      "name": "話術"
     },
     "Well-Traveled": {
       "name": "旅慣れ"
