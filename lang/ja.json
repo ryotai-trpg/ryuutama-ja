@@ -92,10 +92,10 @@
         "spells": "魔法"
       },
       "INVENTORY_TABS": {
-        "arsenal": "武器・防具",
+        "arsenal": "武器･防具",
         "gear": "旅装",
         "herbs": "ハーブ",
-        "containers": "動物・容器"
+        "containers": "動物･容器"
       },
       "CONTEXT": {
         "EFFECT": {
@@ -668,9 +668,9 @@
       "TYPES": {
         "accuracy": "命中チェック",
         "check": "チェック",
-        "condition": "コンディション・チェック",
-        "damage": "ダメージ・チェック",
-        "initiative": "イニシアティブ・チェック",
+        "condition": "コンディション･チェック",
+        "damage": "ダメージ･チェック",
+        "initiative": "イニシアティブ･チェック",
         "journey": "旅歩きチェック",
         "magic": "魔法チェック"
       },
@@ -699,8 +699,8 @@
       "CURRENT_HABITAT": {
         "terrain": "地形",
         "weather": "天候",
-        "title": "現在の地形・天候を設定",
-        "current": "現在の地形・天候",
+        "title": "現在の地形･天候を設定",
+        "current": "現在の地形･天候",
         "targetNumber": "目標値: {number}"
       }
     },
