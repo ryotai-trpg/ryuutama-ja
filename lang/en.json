@@ -75,11 +75,79 @@
   },
   "RYUUTAMA": {
     "ACTOR": {
+      "FIELDS": {},
+      "CREATURE": {
+        "FIELDS": {
+          "condition.immunities.label": "Status Immunities",
+          "condition.rationing.hint": "This penalty is deducted from all checks as a result of lack of food or water.",
+          "condition.rationing.label": "Rationing Penalty",
+          "condition.shape.high.hint": "This ability has its die increased by 1 size (to a maximum of 12) when the actor's Condition is 10 or higher.",
+          "condition.shape.high.label": "Tip-Top Shape",
+          "condition.travel.label": "Critical Travel Check Bonus",
+          "condition.value.label": "Current Condition",
+          "defense.modifiers.magical.label": "Magical",
+          "defense.modifiers.physical.label": "Physical",
+          "resources.mental.bonuses.flat.hint": "This bonus is added to the maximum MP after all other modifiers.",
+          "resources.mental.bonuses.flat.label": "Overall Bonus",
+          "resources.mental.bonuses.level.hint": "This bonus is added to the maximum MP for every level the actor has attained.",
+          "resources.mental.bonuses.level.label": "Per Level Bonus",
+          "resources.mental.max.hint": "The base MP maximum prior to any modifiers.",
+          "resources.mental.max.label": "Base Maximum",
+          "resources.mental.spent.label": "Spent",
+          "resources.stamina.bonuses.flat.hint": "This bonus is added to the maximum HP after all other modifiers.",
+          "resources.stamina.bonuses.flat.label": "Overall Bonus",
+          "resources.stamina.bonuses.level.hint": "This bonus is added to the maximum HP for every level the actor has attained.",
+          "resources.stamina.bonuses.level.label": "Per Level Bonus",
+          "resources.stamina.max.hint": "The base HP maximum prior to any modifiers.",
+          "resources.stamina.max.label": "Base Maximum",
+          "resources.stamina.spent.label": "Spent"
+        }
+      },
       "PARTY": {
-        "FIELDS": {}
+        "FIELDS": {},
+        "actorOwner": "Owner",
+        "placeMembers": "Place Members",
+        "removeRation": "Remove Ration"
       },
       "RYUUJIN": {
         "FIELDS": {}
+      },
+      "MONSTER": {
+        "FIELDS": {},
+        "armor": "Armor",
+        "physical": "Phys",
+        "magical": "Mag",
+        "baseArmor": "Base Armor",
+        "configureAttack": "Configure Attack",
+        "effectDuration": "Duration",
+        "effectSource": "Source",
+        "inventory": "Inventory"
+      },
+      "TRAVELER": {
+        "FIELDS": {},
+        "noteTabs": {
+          "appearance": "Appearance",
+          "hometown": "Hometown / Reason for Travel",
+          "notes": "Notes"
+        },
+        "baseDefensePoints": "Base Defense Points",
+        "capacity": "Capacity",
+        "conditionHigh": "Bonus: {ability}",
+        "conditionHighTooltip": "Tip-Top Shape",
+        "conditionLow": "Out of Shape",
+        "damageReductionMagical": "Magical: {value}",
+        "damageReductionPhysical": "Physical: {value}",
+        "defensePoints": "Defense Points: {value}",
+        "effectDuration": "Duration",
+        "effectSource": "Source",
+        "fumblePoints": "Fumble Points",
+        "gold": "Gold",
+        "imageColor": "Image color",
+        "incantationLearned": "Learned Incantation Spells",
+        "incantationSpells": "Incantations",
+        "initiative": "Initiative: {value}",
+        "seasonAffinity": "Affinity",
+        "shieldDodge": "Shield Dodge Value: {value}"
       },
 
       "TABS": {
@@ -87,15 +155,11 @@
         "details": "Details",
         "effects": "Effects",
         "inventory": "Inventory",
+        "members": "Party Members",
         "notes": "Notes",
+        "rations": "Food & Water",
         "skills": "Skills",
         "spells": "Magic"
-      },
-      "INVENTORY_TABS": {
-        "arsenal": "Weapons & Armor",
-        "gear": "Traveling Gear",
-        "herbs": "Herbs",
-        "containers": "Animals & Containers"
       },
       "CONTEXT": {
         "EFFECT": {
@@ -105,12 +169,13 @@
           "enable": "Enable Effect"
         },
         "ITEM": {
-          "view": "View Item",
-          "edit": "Edit Item",
+          "assignSpecialAbility": "Special Ability",
+          "castSpell": "Cast Spell",
           "delete": "Delete Item",
+          "edit": "Edit Item",
           "equip": "Equip Item",
           "unequip": "Unequip Item",
-          "assignSpecialAbility": "Special Ability"
+          "view": "View Item"
         },
         "MISC": {
           "classTag": "Class: {name}"
@@ -118,56 +183,34 @@
       },
       "TAGS": {
         "category": "Category: {category}",
-        "classes": "Classes",
         "dragonica": "Dragonica No. {number}",
-        "habitatSpecialty": "Terrain / Weather Specialty: {habitat}",
         "level": "Level {level}",
         "masteredWeapon": "Mastered Weapon: {weapon}",
-        "noClass": "No Class",
         "season": "Season: {season}",
-        "type": "Type: {type}"
+        "specialtyTerrain": "Terrain Specialty: {terrain}",
+        "specialtyWeather": "Weather Specialty: {weather}"
       },
+      "activeEffects": "Active Effects",
+      "condition": "Condition",
+      "defenseMagical": "Mag {value}",
+      "defensePhysical": "Phys {value}",
+      "defensePoints": "Defense Points",
+      "defenseValue": "Defense Value",
+      "description": "Description",
+      "disabledEffects": "Inactive Effects",
+      "durability": "Durability",
       "HP": "HP",
+      "incantationSpells": "Incantation Spells",
       "MP": "MP",
       "rollAttack": "Roll Attack",
       "rollCheck": "Roll Check",
-      "condition": "Condition",
-      "capacityPenalty": "{penalty} penalty on all checks",
+      "seasonalSpells": "Seasonal Spells",
+      "spellLevel": "Spell Level",
       "statusImmune": "Immune",
-      "statusSuppressed": "Suppressed ({strength})",
-      "armor": "Armor",
-      "physical": "Physical",
-      "magical": "Magical",
-      "disabledEffects": "Inactive",
-      "activeEffects": "Active",
-      "description": "Description",
-      "incantationSpells": "Incantation Spells",
-      "seasonalSpells": "Seasonal Spells"
-    },
-    "CREATURE": {
-      "FIELDS": {
-        "condition.immunities.label": "Status Immunities",
-        "condition.shape.high.hint": "This ability has its die increased by 1 size (to a maximum of 12) when the actor's Condition is 10 or higher.",
-        "condition.shape.high.label": "Tip-Top Shape",
-        "condition.value.label": "Current Condition",
-        "defense.armor.label": "Base Armor",
-        "defense.modifiers.magical.label": "Magical",
-        "defense.modifiers.physical.label": "Physical",
-        "resources.mental.bonuses.flat.hint": "This bonus is added to the maximum MP after all other modifiers.",
-        "resources.mental.bonuses.flat.label": "Overall Bonus",
-        "resources.mental.bonuses.level.hint": "This bonus is added to the maximum MP for every level the actor has attained.",
-        "resources.mental.bonuses.level.label": "Per Level Bonus",
-        "resources.mental.max.hint": "The base MP maximum prior to any modifiers.",
-        "resources.mental.max.label": "Base Maximum",
-        "resources.mental.spent.label": "Spent",
-        "resources.stamina.bonuses.flat.hint": "This bonus is added to the maximum HP after all other modifiers.",
-        "resources.stamina.bonuses.flat.label": "Overall Bonus",
-        "resources.stamina.bonuses.level.hint": "This bonus is added to the maximum HP for every level the actor has attained.",
-        "resources.stamina.bonuses.level.label": "Per Level Bonus",
-        "resources.stamina.max.hint": "The base HP maximum prior to any modifiers.",
-        "resources.stamina.max.label": "Base Maximum",
-        "resources.stamina.spent.label": "Spent"
-      }
+      "statusImmuneI": "I",
+      "statusSuppressed": "Suppressed",
+      "statusSuppressedS": "S",
+      "temporaryEffects": "Temporary Effects"
     },
     "MONSTER": {
       "FIELDS": {
@@ -198,7 +241,6 @@
         "background.appearance.label": "Appearance",
         "background.hometown.label": "Hometown / Reason for Travel",
         "background.notes.label": "Notes",
-        "details.color.label": "Image Color",
         "details.exp.label": "EXP",
         "details.level.label": "Level",
         "fumbles.value.label": "Fumble Points",
@@ -210,9 +252,6 @@
         "technical": "Technical Type"
       },
       "abilities": "Abilities",
-      "conditionShapeOutOfShape": "Out of Shape",
-      "conditionShapeSelectAbility": "Select Ability",
-      "shape": "Shape",
       "skillSectionLabel": "{name} Skills",
       "otherSkills": "Other Skills"
     },
@@ -265,6 +304,9 @@
     },
 
     "CHAT": {
+      "CHECK": {
+        "grantFumble": "Grant Fumble Point"
+      },
       "DAMAGE": {
         "FIELDS": {},
         "applyDamage": "Apply Damage",
@@ -279,7 +321,8 @@
         "FIELDS": {},
         "applyHealing": "Apply Healing",
         "defaultRollFlavor": "Healing Roll"
-      }
+      },
+      "warnNoActorFoundForCommand": "You must control a token or have an actor assigned to be able to use this chat command."
     },
 
     "COMBAT": {
@@ -293,6 +336,16 @@
         },
 
         "objects": "Objects"
+      },
+      "rollDelayed": "Roll Delayed Initiative"
+    },
+
+    "COMBATANT": {
+      "STANDARD": {
+        "FIELDS": {
+          "initiative.value.label": "Delayed Initiative",
+          "initiative.value.hint": "The combatant's initiative will be replaced with this value starting next round. You can use a placeholder value, '@combatant.initiative', to describe the current initiative value."
+        }
       }
     },
 
@@ -318,13 +371,23 @@
           "title": "Configure Strength"
         },
         "noActors": "No controlled tokens' actors were valid for application of this status."
-      },
-      "EXPIRATION": {
-        "combatEnd": "When combat ends"
+      }
+    },
+
+    "HABITAT": {
+      "noPrimaryParty": "No primary party has been assigned.",
+      "openParty": "Display Party",
+      "targetNumber": "Target Number: {number}",
+      "CONTEXT": {
+        "viewFullImage": "View Full Image"
       }
     },
 
     "ITEM": {
+      "FIELDS": {
+        "identifier.label": "Identifier",
+        "identifier.hint": "A unique identifier for this item. Two items with the same identifier are, for all intents and purposes, considered to be the same item."
+      },
       "CONTEXT": {
         "EFFECT": {
           "edit": "Edit Effect",
@@ -357,8 +420,20 @@
         "size5": "Size 5"
       },
       "TABS": {
+        "actions": "Actions",
         "details": "Details",
-        "effects": "Effects"
+        "effects": "Effects",
+        "identity": "Identity"
+      },
+      "ACTIONS": {
+        "FIELDS": {
+          "damage.formula.label": "Formula",
+          "damage.properties.label": "Properties",
+          "healing.formula.label": "Formula",
+          "healing.properties.label": "Properties"
+        },
+        "damage": "Damage",
+        "healing": "Healing"
       },
       "activeEffects": "Active",
       "defenses": "Defenses",
@@ -399,8 +474,6 @@
 
       "CLASS": {
         "FIELDS": {
-          "identifier.label": "Identifier",
-          "identifier.hint": "A unique identifier for this class item. Two items with the same identifier are, for all intents and purposes, considered to be the same item.",
           "skills.label": "Skills",
           "skills.hint": "Enter uuids of Skill items that will be granted when this class is chosen."
         },
@@ -443,10 +516,7 @@
       },
 
       "SKILL": {
-        "FIELDS": {
-          "identifier.label": "Identifier",
-          "identifier.hint": "A unique identifier for this skill item. Two items with the same identifier are, for all intents and purposes, considered to be the same item."
-        }
+        "FIELDS": {}
       },
 
       "SPELL": {
@@ -558,8 +628,7 @@
         "armor.penalty.label": "Penalty",
         "armor.defense.label": "Defense Points",
         "armor.dodge.label": "Shield Dodge Value"
-      },
-      "shieldDefense": "Shield Defense"
+      }
     },
 
     "PAGE": {
@@ -659,6 +728,28 @@
       "TABLES": "Tables"
     },
 
+    "RATIONS": {
+      "MODIFIER": {
+        "disgusting": "Disgusting",
+        "regular": "Regular",
+        "delicious": "Delicious"
+      },
+      "TYPE": {
+        "animalFeed": "Animal Feed",
+        "food": "Food",
+        "ration": "Ration",
+        "water": "Water"
+      },
+      "rationLabel": "{prefix} {type}"
+    },
+
+    "REQUESTOR": {
+      "requestAll": "Request All",
+      "requestRoll": "Request Roll",
+      "ok": "OK",
+      "title": "Request Roll"
+    },
+
     "ROLL": {
       "WARNING": {
         "fumblesUnavailable": "{name} does not have any Fumble Points available.",
@@ -683,6 +774,9 @@
       "consumeMental": "Consume MP",
       "consumeStamina": "Consume Stamina",
       "critical": "Critical",
+      "initiative": "Initiative",
+      "initiativeUpgrade": "Upgrade Only",
+      "initiativeUpgradeHint": "Only a higher value rolled will take the place of initiative in the Encounter tracker.",
       "magic": "Magic",
       "magicConsumeMental": "Consume MP",
       "magicConsumeMentalHint": "The spell requires {mp} MP to cast.",
@@ -695,25 +789,20 @@
       "weaponBroken": "{weapon} (Broken)"
     },
 
-    "SETTINGS": {
-      "CURRENT_HABITAT": {
-        "terrain": "Terrain",
-        "weather": "Weather",
-        "title": "Configure Current Habitat",
-        "current": "Current Habitat",
-        "targetNumber": "Target Number: {number}"
-      }
-    },
+    "SETTINGS": {},
 
     "SHEET": {
+      "openSourceConfig": "Show Source Config",
       "toggleEditMode": "Toggle Edit Mode"
     },
 
     "SHEETS": {
-      "ActorSheet": "Ryuutama Actor Sheet",
+      "CombatantSheet": "Ryuutama Combatant Sheet",
       "ItemSheet": "Ryuutama Item Sheet",
       "MonsterSheet": "Ryuutama Monster Sheet",
-      "ReferencePageSheet": "Ryuutama Reference Page Sheet"
+      "PartySheet": "Ryuutama Party Sheet",
+      "ReferencePageSheet": "Ryuutama Reference Page Sheet",
+      "TravelerSheet": "Ryuutama Traveler Sheet"
     },
 
     "SIDEBAR": {
@@ -723,13 +812,26 @@
       }
     },
 
+    "SOURCE": {
+      "FIELDS": {
+        "source.book.label": "Book",
+        "source.custom.label": "Custom"
+      },
+      "LONG": "Ryuutama: Natural Fantasy Roleplay",
+      "compendiumSource": "Compendium Source",
+      "source": "Source",
+      "title": "Configure Source: {name}"
+    },
+
     "STATUSES": {
       "injury": "Injury",
       "poison": "Poison",
       "sickness": "Sickness",
       "exhaustion": "Exhaustion",
       "muddled": "Muddled",
-      "shock": "Shock"
+      "shock": "Shock",
+
+      "defeated": "Defeated"
     },
 
     "TERRAIN": {
