@@ -1,0 +1,144 @@
+{
+  "label": "効果",
+  "folders": {
+    "Abilities": "能力値",
+    "Buffs and Debuffs": "強化と弱体化",
+    "Check Bonuses": "チェックボーナス",
+    "Generic Effects": "汎用効果",
+    "Immunities": "状態異常への耐性"
+  },
+  "entries": {
+    "Accuracy +1": {
+      "name": "命中+1"
+    },
+    "Accuracy -2": {
+      "name": "命中-2"
+    },
+    "Autumn's Dusk": {
+      "name": "オータム：ダスク"
+    },
+    "Beautification": {
+      "name": "プチビューティー"
+    },
+    "Camping +2": {
+      "name": "野営チェック+2"
+    },
+    "Condition +1": {
+      "name": "コンディション+1"
+    },
+    "Condition +2": {
+      "name": "コンディション+2"
+    },
+    "Cool Masquerade": {
+      "name": "クール・マスカレイド"
+    },
+    "Crystalight": {
+      "name": "クリスタルライト"
+    },
+    "Defense +1": {
+      "name": "防護点+1"
+    },
+    "Defense +3": {
+      "name": "防護点+3"
+    },
+    "Direction +1": {
+      "name": "方向チェック+1"
+    },
+    "Double Attack": {
+      "name": "2回攻撃"
+    },
+    "Dragonfly Wings": {
+      "name": "トンボの羽根"
+    },
+    "Exhaustion Immunity": {
+      "name": "状態異常への耐性：だるい"
+    },
+    "Extra Storage +5": {
+      "name": "所持サイズ上限+5"
+    },
+    "Grave Glacier": {
+      "name": "グレイヴ・グレーシャー"
+    },
+    "HP +1/Level": {
+      "name": "最大HP+1／レベル"
+    },
+    "HP +5": {
+      "name": "最大HP+5"
+    },
+    "Increased Dexterity": {
+      "name": "敏捷上昇"
+    },
+    "Increased Intelligence": {
+      "name": "知力上昇"
+    },
+    "Increased Spirit": {
+      "name": "精神上昇"
+    },
+    "Increased Strength": {
+      "name": "体力上昇"
+    },
+    "Injury Immunity": {
+      "name": "状態異常への耐性：大ケガ"
+    },
+    "Luck": {
+      "name": "幸運"
+    },
+    "Muddled Immunity": {
+      "name": "状態異常への耐性：ハイ"
+    },
+    "Parasite Eggplant": {
+      "name": "パラサイト・ナス"
+    },
+    "Poison Immunity": {
+      "name": "状態異常への耐性：毒"
+    },
+    "Reduced Dexterity": {
+      "name": "敏捷低下"
+    },
+    "Reduced Intelligence": {
+      "name": "知力低下"
+    },
+    "Reduced Spirit": {
+      "name": "精神低下"
+    },
+    "Reduced Strength": {
+      "name": "体力低下"
+    },
+    "Safety Zero": {
+      "name": "セーフティ・ゼロ"
+    },
+    "Seven Fortune Frigate": {
+      "name": "セブンフォーチュン・フリゲート"
+    },
+    "Shock Immunity": {
+      "name": "状態異常への耐性：ショック"
+    },
+    "Sickness Immunity": {
+      "name": "状態異常への耐性：病気"
+    },
+    "Sprout Ability: Dexterity": {
+      "name": "スプラウト：敏捷"
+    },
+    "Sprout Ability: Intelligence": {
+      "name": "スプラウト：知力"
+    },
+    "Sprout Ability: Spirit": {
+      "name": "スプラウト：精神"
+    },
+    "Sprout Ability: Strength": {
+      "name": "スプラウト：体力"
+    },
+    "Weapon Grace: Blade": {
+      "name": "武の嗜み：剣"
+    },
+    "Weapon Grace: Bow": {
+      "name": "武の嗜み：弓"
+    },
+    "Weapon Grace: Polearm": {
+      "name": "武の嗜み：槍"
+    },
+    "Winter Sleep": {
+      "name": "フユノネムリ"
+    }
+  }
+}

@@ -17,589 +17,589 @@
   },
   "entries": {
     "Anaconda": {
-      "name": "Anaconda",
+      "name": "アナコンダ",
       "items": {
         "Coil": {
-          "name": "Coil"
+          "name": "巻きつき"
         }
       }
     },
     "Animal II": {
-      "name": "Animal II"
+      "name": "獣LV2"
     },
     "Animal III": {
-      "name": "Animal III"
+      "name": "獣LV3"
     },
     "Animal IV": {
-      "name": "Animal IV"
+      "name": "獣LV4"
     },
     "Animal V": {
-      "name": "Animal V"
+      "name": "獣LV5"
     },
     "Basilisk": {
-      "name": "Basilisk",
+      "name": "バジリスク",
       "items": {
         "Petrifying Glance": {
-          "name": "Petrifying Glance"
+          "name": "石化の視線"
         }
       }
     },
     "Black Death Skull": {
-      "name": "Black Death Skull",
+      "name": "黒死髑髏",
       "items": {
         "Bringer of Death": {
-          "name": "Bringer of Death"
+          "name": "死を撒き散らすもの"
         }
       }
     },
     "Brave Bamboo": {
-      "name": "Brave Bamboo",
+      "name": "猛将竹",
       "items": {
         "Bamboo of Anger": {
-          "name": "Bamboo of Anger"
+          "name": "怒りの筍"
         }
       }
     },
     "Calacassa": {
-      "name": "Calacassa"
+      "name": "カラカッサ"
     },
     "Charming Rafflesia": {
-      "name": "Charming Rafflesia",
+      "name": "チャーミング・ラフレシア",
       "items": {
         "Charming Aroma": {
-          "name": "Charming Aroma"
+          "name": "魅了の芳香"
         }
       }
     },
     "Chimaera": {
-      "name": "Chimaera",
+      "name": "キマイラ",
       "items": {
         "Fire Breath": {
-          "name": "Fire Breath"
+          "name": "炎の吐息"
         }
       }
     },
     "Cockatrice": {
-      "name": "Cockatrice",
+      "name": "コカトリス",
       "items": {
         "Petrifying Beak": {
-          "name": "Petrifying Beak"
+          "name": "石化のくちばし"
         }
       }
     },
     "Coppelia": {
-      "name": "Coppelia",
+      "name": "コッペリア",
       "items": {
         "Man-iken": {
-          "name": "Man-iken"
+          "name": "人まね"
         }
       }
     },
     "Death Grass": {
-      "name": "Death Grass",
+      "name": "デス・グラス",
       "items": {
         "Blade Trap": {
-          "name": "Blade Trap"
+          "name": "刃の罠"
         }
       }
     },
     "Decayter": {
-      "name": "Decayter",
+      "name": "ディケイター",
       "items": {
         "Rotting": {
-          "name": "Rotting"
+          "name": "腐敗進行"
         }
       }
     },
     "Demoncat": {
-      "name": "Demoncat",
+      "name": "魔猿",
       "items": {
         "Boisterous Dance": {
-          "name": "Boisterous Dance"
+          "name": "乱舞"
         }
       }
     },
     "Dragon Madder": {
-      "name": "Dragon Madder",
+      "name": "竜狂い",
       "items": {
         "Mid-Magic": {
-          "name": "Mid-Magic"
+          "name": "魔法・中級"
         }
       }
     },
     "Dulahan": {
-      "name": "Dulahan",
+      "name": "デュラハン",
       "items": {
         "Blade of Magic": {
-          "name": "Blade of Magic"
+          "name": "魔道の剛剣"
         }
       }
     },
     "Earth Tiger": {
-      "name": "Earth Tiger",
+      "name": "ツチトラ",
       "items": {
         "Water Vampirism": {
-          "name": "Water Vampirism"
+          "name": "水分吸収"
         }
       }
     },
     "Evil Soul": {
-      "name": "Evil Soul",
+      "name": "イービル・ソウル",
       "items": {
         "Evil Whispers": {
-          "name": "Evil Whispers"
+          "name": "邪悪な囁き"
         }
       }
     },
     "Factory": {
-      "name": "Factory",
+      "name": "ファクトリー",
       "items": {
         "Magical Factory": {
-          "name": "Magical Factory"
+          "name": "魔法生物製造工場"
         }
       }
     },
     "False Egg": {
-      "name": "False Egg",
+      "name": "ニセたまご蟹",
       "items": {
         "Egg-like": {
-          "name": "Egg-like"
+          "name": "たまごっぽい"
         }
       }
     },
     "Foxphorous": {
-      "name": "Foxphorous",
+      "name": "リンギツネ",
       "items": {
         "Flames of Envy": {
-          "name": "Flames of Envy"
+          "name": "嫉妬の炎"
         }
       }
     },
     "Frozen Statue": {
-      "name": "Frozen Statue",
+      "name": "氷像",
       "items": {
         "Magical Ice Storm": {
-          "name": "Magical Ice Storm"
+          "name": "魔氷の嵐"
         }
       }
     },
     "Garden Tortoise": {
-      "name": "Garden Tortoise",
+      "name": "ガーデン・トータス",
       "items": {
         "Herb Treasure Trove": {
-          "name": "Herb Treasure Trove"
+          "name": "薬草の宝庫"
         }
       }
     },
     "Ghost Beast": {
-      "name": "Ghost Beast",
+      "name": "怪獣",
       "items": {
         "Angry Riot": {
-          "name": "Angry Riot"
+          "name": "あばれる"
         }
       }
     },
     "Giant Ant": {
-      "name": "Giant Ant"
+      "name": "オオアリ"
     },
     "Gobroach": {
-      "name": "Gobroach",
+      "name": "ゴブローチ",
       "items": {
         "Double Attack": {
-          "name": "Double Attack"
+          "name": "2回攻撃"
         }
       }
     },
     "Griffon": {
-      "name": "Griffon",
+      "name": "グリフォン",
       "items": {
         "Double Attack": {
-          "name": "Double Attack"
+          "name": "2回攻撃"
         }
       }
     },
     "Halloween March": {
-      "name": "Halloween March",
+      "name": "ハロウィン・マーチ",
       "items": {
         "Night of 100 Demons": {
-          "name": "Night of 100 Demons"
+          "name": "百鬼夜行"
         }
       }
     },
     "Haniwa Golem": {
-      "name": "Haniwa Golem",
+      "name": "ハニワゴーレム",
       "items": {
         "Double Attack": {
-          "name": "Double Attack"
+          "name": "2回攻撃"
         }
       }
     },
     "Hellhound": {
-      "name": "Hellhound",
+      "name": "ヘルハウンド",
       "items": {
         "Double Attack": {
-          "name": "Double Attack"
+          "name": "2回攻撃"
         }
       }
     },
     "High Roadrunner": {
-      "name": "High Roadrunner"
+      "name": "ハイロードランナー"
     },
     "High-level Bandit": {
-      "name": "High-level Bandit"
+      "name": "高レベル地形盗賊"
     },
     "High-level Dragon": {
-      "name": "High-level Dragon",
+      "name": "大きいノラ竜",
       "items": {
         "Mother Nature's Rampage": {
-          "name": "Mother Nature's Rampage"
+          "name": "狂える大自然"
         }
       }
     },
     "High-level Magician": {
-      "name": "High-level Magician"
+      "name": "上級魔術師"
     },
     "Hobneko-Goblin": {
-      "name": "Hobneko-Goblin",
+      "name": "ホブネコゴブリン",
       "items": {
         "Cat People": {
-          "name": "Cat People"
+          "name": "猫の民"
         }
       }
     },
     "Hoodlum": {
-      "name": "Hoodlum"
+      "name": "ごろつき"
     },
     "Hungry Mole": {
-      "name": "Hungry Mole",
+      "name": "おおぐいモグラ",
       "items": {
         "Burrow": {
-          "name": "Burrow"
+          "name": "地中潜行"
         }
       }
     },
     "Kamaitachi (Sickle Weasel)": {
-      "name": "Kamaitachi (Sickle Weasel)",
+      "name": "カマイタチ",
       "items": {
         "Kamaitachi": {
-          "name": "Kamaitachi"
+          "name": "かまいたち"
         }
       }
     },
     "Knight": {
-      "name": "Knight"
+      "name": "騎士"
     },
     "Koneko-Goblin": {
-      "name": "Koneko-Goblin",
+      "name": "コネコゴブリン",
       "items": {
         "Cat People": {
-          "name": "Cat People"
+          "name": "猫の民"
         }
       }
     },
     "Lady Saucer": {
-      "name": "Lady Saucer",
+      "name": "レディ・ソーサー",
       "items": {
         "9 Saucers": {
-          "name": "9 Saucers"
+          "name": "9枚の皿"
         }
       }
     },
     "Leemee Alone": {
-      "name": "Leemee Alone"
+      "name": "ホットイテクレ"
     },
     "Lich": {
-      "name": "Lich",
+      "name": "リッチ",
       "items": {
         "Magician of Hades": {
-          "name": "Magician of Hades"
+          "name": "冥府の魔術師"
         }
       }
     },
     "Lightstalk": {
-      "name": "Lightstalk",
+      "name": "光線樹",
       "items": {
         "Laser Beam": {
-          "name": "Laser Beam"
+          "name": "レーザー照射"
         }
       }
     },
     "Low-level Bandit": {
-      "name": "Low-level Bandit"
+      "name": "低レベル地形盗賊"
     },
     "Low-level Dragon": {
-      "name": "Low-level Dragon",
+      "name": "小さいノラ竜",
       "items": {
         "Mother Nature's Rampage": {
-          "name": "Mother Nature's Rampage"
+          "name": "狂える小自然"
         }
       }
     },
     "Loyal Dog": {
-      "name": "Loyal Dog",
+      "name": "忠犬",
       "items": {
         "Bond": {
-          "name": "Bond"
+          "name": "絆"
         }
       }
     },
     "Magic Hand": {
-      "name": "Magic Hand"
+      "name": "魔法の手"
     },
     "Maximillion Kabuto": {
-      "name": "Maximillion Kabuto"
+      "name": "マクシミリアン・オオカブト"
     },
     "Meta Gnoll": {
-      "name": "Meta Gnoll",
+      "name": "メタ・ノール",
       "items": {
         "Demon Liquor": {
-          "name": "Demon Liquor"
+          "name": "酒の魔力"
         }
       }
     },
     "Meteoric Iron": {
-      "name": "Meteoric Iron",
+      "name": "隕鉄",
       "items": {
         "Star's Blessing": {
-          "name": "Star's Blessing"
+          "name": "星界の加護"
         }
       }
     },
     "Mid-level Dragon": {
-      "name": "Mid-level Dragon",
+      "name": "中くらいのノラ竜",
       "items": {
         "Mother Nature's Rampage": {
-          "name": "Mother Nature's Rampage"
+          "name": "狂える中自然"
         }
       }
     },
     "Mid-level Magician": {
-      "name": "Mid-level Magician"
+      "name": "中級魔術師"
     },
     "Militia": {
-      "name": "Militia"
+      "name": "衛兵"
     },
     "Milk Maid": {
-      "name": "Milk Maid",
+      "name": "ミルクオトメ",
       "items": {
         "Wishcow": {
-          "name": "Wishcow"
+          "name": "聖なる牛"
         }
       }
     },
     "Mimic Hut": {
-      "name": "Mimic Hut",
+      "name": "避難小屋型ミミック",
       "items": {
         "Thoughtless Humans": {
-          "name": "Thoughtless Humans"
+          "name": "人間ホイホイ"
         }
       }
     },
     "Moai": {
-      "name": "Moai",
+      "name": "モアイ",
       "items": {
         "Stoneheart": {
-          "name": "Stoneheart"
+          "name": "石の心"
         }
       }
     },
     "Mob Beast": {
-      "name": "Mob Beast"
+      "name": "モブ・ビースト"
     },
     "Mummy": {
-      "name": "Mummy",
+      "name": "マミー",
       "items": {
         "Cursed Palm": {
-          "name": "Cursed Palm"
+          "name": "呪いの手のひら"
         }
       }
     },
     "Myconid": {
-      "name": "Myconid"
+      "name": "マイコニド"
     },
     "Napalm Palm": {
-      "name": "Napalm Palm",
+      "name": "ナパーム・パーム",
       "items": {
         "Seed Shooter": {
-          "name": "Seed Shooter"
+          "name": "木の実爆弾"
         }
       }
     },
     "Neko-Goblin": {
-      "name": "Neko-Goblin",
+      "name": "ネコゴブリン",
       "items": {
         "Cat People": {
-          "name": "Cat People"
+          "name": "猫の民"
         }
       }
     },
     "Parasite Eggplant": {
-      "name": "Parasite Eggplant",
+      "name": "パラサイト・ナス",
       "items": {
         "Parasite": {
-          "name": "Parasite"
+          "name": "寄生"
         }
       }
     },
     "Pegasus": {
-      "name": "Pegasus"
+      "name": "ペガサス"
     },
     "Petrified Fossil": {
-      "name": "Petrified Fossil",
+      "name": "石化した化石",
       "items": {
         "Double Attack": {
-          "name": "Double Attack"
+          "name": "2回攻撃"
         }
       }
     },
     "Plantimal": {
-      "name": "Plantimal"
+      "name": "動植物"
     },
     "Poison Toad": {
-      "name": "Poison Toad",
+      "name": "どくガマ",
       "items": {
         "Change to Poison": {
-          "name": "Change to Poison"
+          "name": "毒変化"
         }
       }
     },
     "PseudoParasol": {
-      "name": "PseudoParasol",
+      "name": "パラソルもどき",
       "items": {
         "Inner Prison": {
-          "name": "Inner Prison"
+          "name": "体内監獄"
         }
       }
     },
     "Radioactive Gobroach": {
-      "name": "Radioactive Gobroach",
+      "name": "ラジオアクティブ・ゴブローチ",
       "items": {
         "Nuclear Summer": {
-          "name": "Nuclear Summer"
+          "name": "核の夏"
         }
       }
     },
     "Red Demon": {
-      "name": "Red Demon",
+      "name": "レッド・デーモン",
       "items": {
         "Berserk Spirit": {
-          "name": "Berserk Spirit"
+          "name": "暴走する精神"
         }
       }
     },
     "Riding Egg": {
-      "name": "Riding Egg",
+      "name": "のるたまご",
       "items": {
         "Travelers' Blessing": {
-          "name": "Travelers' Blessing"
+          "name": "旅人への祝福"
         }
       }
     },
     "Rock Eater": {
-      "name": "Rock Eater"
+      "name": "岩喰らい"
     },
     "Running Egg": {
-      "name": "Running Egg",
+      "name": "はしるたまご",
       "items": {
         "Travelers' Blessing": {
-          "name": "Travelers' Blessing"
+          "name": "旅人への祝福"
         }
       }
     },
     "Skeleton": {
-      "name": "Skeleton"
+      "name": "スケルトン"
     },
     "Sky Gobroach": {
-      "name": "Sky Gobroach",
+      "name": "ゴブローチ・スカイ",
       "items": {
         "Wing Beat": {
-          "name": "Wing Beat"
+          "name": "飛翔"
         }
       }
     },
     "Slime": {
-      "name": "Slime",
+      "name": "スライム",
       "items": {
         "Slimy Body": {
-          "name": "Slimy Body"
+          "name": "粘液の体"
         }
       }
     },
     "Speckled Bee": {
-      "name": "Speckled Bee",
+      "name": "マダラバチ",
       "items": {
         "Poison Stinger": {
-          "name": "Poison Stinger"
+          "name": "毒針"
         }
       }
     },
     "Symphonic Crystal": {
-      "name": "Symphonic Crystal",
+      "name": "シンフォニック・クリスタル",
       "items": {
         "Music of the Earth": {
-          "name": "Music of the Earth"
+          "name": "大地の音楽"
         }
       }
     },
     "Thousandbones": {
-      "name": "Thousandbones",
+      "name": "万骨",
       "items": {
         "Double Attack": {
-          "name": "Double Attack"
+          "name": "2回攻撃"
         }
       }
     },
     "Toy Soldier": {
-      "name": "Toy Soldier"
+      "name": "おもちゃの兵隊さん"
     },
     "Tumbling Nest": {
-      "name": "Tumbling Nest",
+      "name": "タンブリング・ネスト",
       "items": {
         "Rolling Attack": {
-          "name": "Rolling Attack"
+          "name": "大玉転がし"
         }
       }
     },
     "Tyrant Rose": {
-      "name": "Tyrant Rose",
+      "name": "タイラント・ローズ",
       "items": {
         "Vampirism": {
-          "name": "Vampirism"
+          "name": "吸血"
         }
       }
     },
     "Unicorn": {
-      "name": "Unicorn",
+      "name": "ユニコーン",
       "items": {
         "Healing Horn": {
-          "name": "Healing Horn"
+          "name": "癒しの一角"
         }
       }
     },
     "Vampire": {
-      "name": "Vampire",
+      "name": "ヴァンパイア",
       "items": {
         "Undead Aristocracy": {
-          "name": "Undead Aristocracy"
+          "name": "不死の血族"
         }
       }
     },
     "Walking Egg": {
-      "name": "Walking Egg",
+      "name": "あるくたまご",
       "items": {
         "Travelers' Blessing": {
-          "name": "Travelers' Blessing"
+          "name": "旅人への祝福"
         }
       }
     },
     "Zombie": {
-      "name": "Zombie"
+      "name": "ゾンビ"
     },
     "Zordfish": {
-      "name": "Zordfish",
+      "name": "斬馬",
       "items": {
         "Cut in 2": {
-          "name": "Cut in 2"
+          "name": "一刀両断"
         }
       }
     }
