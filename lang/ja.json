@@ -149,14 +149,14 @@
       "PARTY": {
         "actorOwner": "所有者",
         "placeMembers": "メンバーを配置",
-        "removeRation": "食料を取り除く"
+        "removeRation": "1つ取り除く"
       },
       "MONSTER": {
         "armor": "防護点",
         "baseArmor": "基本防護点",
         "configureAttack": "攻撃設定",
         "effectDuration": "効果時間",
-        "effectSource": "出典",
+        "effectSource": "発生元",
         "inventory": "アイテム",
         "magical": "魔法",
         "physical": "物理"
@@ -175,7 +175,7 @@
         "damageReductionPhysical": "物理: {value}",
         "defensePoints": "防護点: {value}",
         "effectDuration": "効果時間",
-        "effectSource": "出典",
+        "effectSource": "発生元",
         "fumblePoints": "1ゾロポイント",
         "gold": "ゴールド",
         "imageColor": "イメージカラー",
@@ -973,7 +973,7 @@
         }
       },
       "ADVANCEMENT": {
-        "configureTitle": "{name}設定",
+        "configureTitle": "{name}の設定",
         "title": "レベルアップ: {name}",
         "CLASS": {
           "FIELDS": {

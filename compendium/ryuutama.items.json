@@ -6,11 +6,8 @@
   },
   "folders": {
     "Accessories": "アクセサリ",
-    "Animals": "動物",
     "Armor": "鎧",
-    "Big Containers": "大型容器",
     "Capes": "マント",
-    "Containers": "容器",
     "Enhance Type": "エンハンス系",
     "Hats": "帽子",
     "Healing Herbs": "ヒーリングハーブ",
@@ -30,17 +27,8 @@
     "Axe": {
       "name": "斧"
     },
-    "Backpack": {
-      "name": "背負い袋"
-    },
-    "Barrel": {
-      "name": "タル"
-    },
     "Barrierwood Stalk": {
       "name": "結界樹枝"
-    },
-    "Belt Pouch": {
-      "name": "ベルトポーチ"
     },
     "Black Temple Melon": {
       "name": "黒ガラン瓜"
@@ -98,9 +86,6 @@
     "Heavy Shield": {
       "name": "ヘヴィ・シールド"
     },
-    "Herb Bottle": {
-      "name": "ハーブボトル"
-    },
     "Hiking Staff": {
       "name": "坂道の杖",
       "requirement": "岩場・山"
@@ -112,15 +97,6 @@
     "Kingmilk Salve": {
       "name": "王乳エリクサー"
     },
-    "Large Backpack": {
-      "name": "大型背負い袋"
-    },
-    "Large Pack Animal": {
-      "name": "大型の荷運び用動物"
-    },
-    "Large Riding Animal": {
-      "name": "大型の乗用動物"
-    },
     "Light Armor": {
       "name": "ライト・アーマー"
     },
@@ -129,9 +105,6 @@
     },
     "Light Shield": {
       "name": "ライト・シールド"
-    },
-    "Magic Jar": {
-      "name": "魔法瓶"
     },
     "Medium Armor": {
       "name": "ミディアム・アーマー"
@@ -143,12 +116,6 @@
       "name": "泥よけ靴",
       "requirement": "湿地"
     },
-    "Pack Animal": {
-      "name": "荷運び用動物"
-    },
-    "Pet Animal": {
-      "name": "ペット動物"
-    },
     "Polearm": {
       "name": "槍"
     },
@@ -159,9 +126,6 @@
     "Raincoat": {
       "name": "雨よけマント",
       "requirement": "雨・豪雨・雪"
-    },
-    "Riding Animal": {
-      "name": "乗用動物"
     },
     "Sand Hood": {
       "name": "砂よけフード",
@@ -186,9 +150,6 @@
     "Sunset Hime Apple": {
       "name": "夕陽のヒメリンゴ"
     },
-    "Travel Bag": {
-      "name": "ずた袋"
-    },
     "Walking Shoes": {
       "name": "道歩き靴",
       "requirement": "街道"
@@ -201,9 +162,6 @@
       "name": "防寒マント",
       "requirement": "寒い"
     },
-    "Waterskin": {
-      "name": "水袋"
-    },
     "White Night Chrysanthemum": {
       "name": "白夜ハルシャ菊"
     },
@@ -214,9 +172,6 @@
     "Windcrying Tulip": {
       "name": "風泣きチューリップ",
       "terrain": "強風時のみ"
-    },
-    "Wooden Chest": {
-      "name": "木箱"
     },
     "Woolen Hat": {
       "name": "毛皮の帽子",
