@@ -38,7 +38,7 @@
     },
     "Cool Masquerade": {
       "name": "クール・マスカレイド",
-      "description": "<p>精神系の状態異常の影響を受けない。</p>"
+      "description": "<p>精神系状態異常の影響を受けない。</p>"
     },
     "Crystalight": {
       "name": "クリスタルライト",
@@ -70,7 +70,7 @@
     },
     "Extra Storage +5": {
       "name": "所持サイズ上限+5",
-      "description": "<p>運べる合計サイズが5増える。</p>"
+      "description": "<p>所持サイズ上限が5増える。</p>"
     },
     "Grave Glacier": {
       "name": "グレイヴ・グレーシャー",
@@ -114,7 +114,7 @@
     },
     "Parasite Eggplant": {
       "name": "パラサイト・ナス",
-      "description": "<p>HPとMPに+10、イニシアティブ、コンディション、防護点に+1のボーナスを得る。</p>"
+      "description": "<p>最大HPと最大MPに+10、イニシアティブ、コンディション、防護点に+1のボーナスを得る。</p>"
     },
     "Poison Immunity": {
       "name": "状態異常への耐性：毒",
@@ -142,7 +142,7 @@
     },
     "Seven Fortune Frigate": {
       "name": "セブンフォーチュン・フリゲート",
-      "description": "<p>ファンブルがすべてクリティカルになる。</p>"
+      "description": "<p>1ゾロがすべてクリティカルになる。</p>"
     },
     "Shock Immunity": {
       "name": "状態異常への耐性：ショック",

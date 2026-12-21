@@ -72,7 +72,7 @@
             },
             "shape": {
               "high": {
-                "hint": "この能力は、キャラクターのコンディションが10以上のとき、ダイスサイズが1つ大きくなる（最大12まで）。",
+                "hint": "この能力値は、キャラクターのコンディションが10以上のとき、ダイスサイズが1つ大きくなります（最大d12まで）。",
                 "label": "絶好調"
               }
             },
@@ -86,10 +86,10 @@
           "defense": {
             "modifiers": {
               "magical": {
-                "label": "魔法的"
+                "label": "魔法"
               },
               "physical": {
-                "label": "物理的"
+                "label": "物理"
               }
             }
           },
@@ -98,11 +98,11 @@
               "bonuses": {
                 "flat": {
                   "hint": "このボーナスは、他のすべての修正の後に最大MPに加算されます。",
-                  "label": "全般ボーナス"
+                  "label": "全体ボーナス"
                 },
                 "level": {
                   "hint": "このボーナスは、キャラクターが到達したレベルごとに最大MPに加算されます。",
-                  "label": "毎レベルボーナス"
+                  "label": "レベルごとのボーナス"
                 }
               },
               "max": {
@@ -117,11 +117,11 @@
               "bonuses": {
                 "flat": {
                   "hint": "このボーナスは、他のすべての修正の後に最大HPに加算されます。",
-                  "label": "全般ボーナス"
+                  "label": "全体ボーナス"
                 },
                 "level": {
                   "hint": "このボーナスは、キャラクターが到達したレベルごとに最大HPに加算されます。",
-                  "label": "毎レベルボーナス"
+                  "label": "レベルごとのボーナス"
                 }
               },
               "max": {
@@ -207,7 +207,7 @@
           }
         },
         "ATTACK": {
-          "abilities": "能力",
+          "abilities": "能力値",
           "accuracy": "命中",
           "damage": "ダメージ",
           "defaultAbility": "デフォルト（{ability}）",
@@ -287,7 +287,7 @@
           "magic": "マジックタイプ",
           "technical": "テクニックタイプ"
         },
-        "abilities": "能力",
+        "abilities": "能力値",
         "baseDefensePoints": "基本防護点",
         "browseSpells": "（クリックして{category}を閲覧）",
         "capacity": "所持サイズ",
@@ -430,8 +430,8 @@
         "FIELDS": {
           "choice": {
             "chosen": {
-              "label": "選択した能力",
-              "hint": "偶数レベルごとに、[体力]、[敏捷]、[知力]、[精神]から1つの能力を選択し、ダイスサイズを1つ大きくできます（最大d12まで）。"
+              "label": "選択した能力値",
+              "hint": "偶数レベルごとに、[体力]、[敏捷]、[知力]、[精神]から1つの能力値を選択し、ダイスサイズを1つ大きくできます（最大d12まで）。"
             }
           }
         },
@@ -517,7 +517,7 @@
         },
         "label": "習得武器の設定"
       },
-      "title": "レベルアップ: {name} - {nth}レベル"
+      "title": "レベルアップ: {name}"
     },
     "BROWSER": {
       "FILTERS": {
@@ -624,10 +624,10 @@
           "strength": {
             "bypass": {
               "hint": "この状態異常が、キャラクターのコンディションに関係なく変更を適用するかどうか。",
-              "label": "バイパス"
+              "label": "コンディションを無視"
             },
             "value": {
-              "hint": "状態異常の強度は、キャラクターがそれにどのくらいかかり易いかを決定します。",
+              "hint": "状態異常の強度は、キャラクターがそれにどのくらいかかりやすいかを決定します。",
               "label": "強度"
             }
           }
@@ -1056,8 +1056,8 @@
         "configuration": "魔法設定",
         "costLabel": "{mp}MP",
         "duration": "効果時間",
-        "durationLabel": "{units} {type}",
-        "timing": "魔法タイミング"
+        "durationLabel": "{units}{type}",
+        "timing": "発動と効果時間"
       },
       "WEAPON": {
         "FIELDS": {
@@ -1135,9 +1135,9 @@
     "ROLL": {
       "DAMAGE": {
         "PROPERTIES": {
-          "damageMental": "MPダメージ",
-          "ignoreArmor": "防御無視",
-          "magical": "魔法的",
+          "damageMental": "MPにもダメージ",
+          "ignoreArmor": "防護点無視",
+          "magical": "魔法",
           "mythril": "ミスリル",
           "orichalcum": "オリハルコン"
         }
@@ -1156,14 +1156,14 @@
         "journey": "旅歩きチェック",
         "magic": "魔法チェック"
       },
-      "abilities": "能力",
+      "abilities": "能力値",
       "concentration": "集中",
       "conditionRemoveStatuses": "状態異常を削除",
       "conditionRemoveStatusesHint": "コンディションを更新した後、適用されなくなった状態異常を削除しますか？",
       "conditionUpdateScore": "コンディションを更新",
       "consumeFumble": "1ゾロポイント消費",
       "consumeMental": "MP消費",
-      "consumeStamina": "耐久度消費",
+      "consumeStamina": "HP消費",
       "critical": "クリティカル",
       "initiative": "イニシアティブ",
       "initiativeUpgrade": "上回ったときのみ更新",

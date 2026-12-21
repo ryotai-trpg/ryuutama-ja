@@ -1,5 +1,9 @@
 {
   "label": "魔法",
+  "mapping": {
+    "target": "system.spell.target.custom",
+    "duration": "system.spell.duration.custom"
+  },
   "folders": {
     "Fall Magic": "秋魔法",
     "High Level": "上級",
@@ -13,31 +17,40 @@
   },
   "entries": {
     "A Little Beauty": {
-      "name": "プチビューティー"
+      "name": "プチビューティー",
+      "target": "1人"
     },
     "Absolute Zero Clock": {
-      "name": "アブソリュートゼロ・クロック"
+      "name": "アブソリュートゼロ・クロック",
+      "duration": "d4ラウンド"
     },
     "Alert Bell Alarm": {
-      "name": "アラート・ベルアラーム"
+      "name": "アラート・ベルアラーム",
+      "target": "10平方m"
     },
     "Animal Tamer": {
-      "name": "アニマル・テイマー"
+      "name": "アニマル・テイマー",
+      "target": "動物7体まで"
     },
     "Anywhere Cottage": {
-      "name": "エニウェア・コテージ"
+      "name": "エニウェア・コテージ",
+      "target": "空間"
     },
     "Arrow Compass": {
       "name": "アローコンパス"
     },
     "Attack of the Killer Object": {
-      "name": "アタック・オブ・キラーオブジェ"
+      "name": "アタック・オブ・キラーオブジェ",
+      "target": "1人"
     },
     "Autumn Sky": {
-      "name": "アキノソラ"
+      "name": "アキノソラ",
+      "target": "1人"
     },
     "Autumn's Dusk": {
-      "name": "オータム：ダスク"
+      "name": "オータム：ダスク",
+      "target": "7人まで",
+      "duration": "飛行中"
     },
     "Be Brave": {
       "name": "トライ・ブレイブ"
@@ -49,181 +62,243 @@
       "name": "イバラノソノ"
     },
     "Call Squall Code": {
-      "name": "コール・スコール・コード"
+      "name": "コール・スコール・コード",
+      "target": "5平方m"
     },
     "Candy Ice Cube": {
-      "name": "キャンディ・アイスキューブ"
+      "name": "キャンディ・アイスキューブ",
+      "target": "空いた場所"
     },
     "Cat's Drive": {
-      "name": "キャッツ・ドライブ"
+      "name": "キャッツ・ドライブ",
+      "target": "術者から5平方m"
     },
     "Catch an Evil Wind": {
-      "name": "キャッチ・ア・ウインドイーヴィル"
+      "name": "キャッチ・ア・ウインドイーヴィル",
+      "target": "1人",
+      "duration": "治るまで"
     },
     "Chocolate Cosmos": {
-      "name": "チョコレートコスモス"
+      "name": "チョコレートコスモス",
+      "target": "1人",
+      "duration": "治るまで"
     },
     "Cool Masquerade": {
-      "name": "クール・マスカレイド"
+      "name": "クール・マスカレイド",
+      "target": "1人"
     },
     "Cure Plus Plus": {
-      "name": "キュア・プラス・プラス"
+      "name": "キュア・プラス・プラス",
+      "target": "1人"
     },
     "Cure Plus XL": {
-      "name": "キュア・プラス・エール"
+      "name": "キュア・プラス・エール",
+      "target": "1人"
     },
     "Cure Touch": {
-      "name": "キュア・タッチ"
+      "name": "キュア・タッチ",
+      "target": "1人"
     },
     "Cyclone": {
-      "name": "ウズライ"
+      "name": "ウズライ",
+      "target": "1人+術者"
     },
     "Detect Loveheart": {
-      "name": "ディテクト・コイゴコロ"
+      "name": "ディテクト・コイゴコロ",
+      "target": "恋心"
     },
     "Dragon Banquet": {
-      "name": "リュウサン"
+      "name": "リュウサン",
+      "target": "7人まで"
     },
     "Dragon Fly": {
-      "name": "ドラゴンフライ"
+      "name": "ドラゴンフライ",
+      "target": "1人"
     },
     "Dragon Sign": {
-      "name": "ドラゴンサイン"
+      "name": "ドラゴンサイン",
+      "target": "指定した人物"
     },
     "Dragonica, Open!": {
-      "name": "オープン・ドラコニカ"
+      "name": "オープン・ドラコニカ",
+      "target": "1人"
     },
     "Elfwish": {
-      "name": "ネガイコビト"
+      "name": "ネガイコビト",
+      "target": "作業1つ",
+      "duration": "一晩"
     },
     "Emina Nonno": {
-      "name": "エミナ・ノンノ"
+      "name": "エミナ・ノンノ",
+      "target": "触れた場所"
     },
     "Enhanced Red Hand": {
-      "name": "エンハンスド・レッドハンド"
+      "name": "エンハンスド・レッドハンド",
+      "target": "1人"
     },
     "Fallen Leaves": {
-      "name": "フォールンリーブス"
+      "name": "フォールンリーブス",
+      "target": "地面"
     },
     "Grateful Scarecrow": {
-      "name": "グレイトフル・スケアクロウ"
+      "name": "グレイトフル・スケアクロウ",
+      "target": "1人"
     },
     "Grave Glacier": {
-      "name": "グレイヴ・グレーシャー"
+      "name": "グレイヴ・グレーシャー",
+      "target": "1人",
+      "duration": "溶けるまで"
     },
     "Harvest Moon": {
       "name": "ネームドムーン"
     },
     "Hayabusa": {
-      "name": "ハヤブサ"
+      "name": "ハヤブサ",
+      "target": "1人"
     },
     "Icesword of Desire": {
-      "name": "デザイアー・アイスソード"
+      "name": "デザイアー・アイスソード",
+      "target": "1人"
     },
     "Kaguya's Leylance": {
-      "name": "カグヤ・レイランス"
+      "name": "カグヤ・レイランス",
+      "target": "1人"
     },
     "Knights of Cleaning": {
-      "name": "ナイツ・オブ・クリーニング"
+      "name": "ナイツ・オブ・クリーニング",
+      "target": "汚れた衣類"
     },
     "Koro-pok-kuru Cute Leaf": {
-      "name": "コロポックル・キュートリーフ"
+      "name": "コロポックル・キュートリーフ",
+      "target": "7人まで"
     },
     "Lie": {
-      "name": "ラィ"
+      "name": "ラィ",
+      "target": "1人"
     },
     "Lightning Bug Net": {
-      "name": "ライトニング・カヤ"
+      "name": "ライトニング・カヤ",
+      "target": "5平方m"
     },
     "Luck Luck Luck": {
-      "name": "ラック・ラック・ラック"
+      "name": "ラック・ラック・ラック",
+      "target": "3人"
     },
     "Magematik Shield": {
-      "name": "メイジマティック・シールド"
+      "name": "メイジマティック・シールド",
+      "target": "1人"
     },
     "Magic Jam Bottle": {
-      "name": "マジックジャム・ボトル"
+      "name": "マジックジャム・ボトル",
+      "target": "食べ物"
     },
     "Magical Kotatsu & Mikan": {
-      "name": "マジカルコタツ＆マジミカン"
+      "name": "マジカルコタツ＆マジミカン",
+      "target": "空いた場所"
     },
     "Mignon Bivouac": {
-      "name": "ミノーン・ビバーク"
+      "name": "ミノーン・ビバーク",
+      "target": "1人"
     },
     "Min-Min Cicada Chorus": {
       "name": "ミン・ミックスコーラス"
     },
     "Otome Tears": {
-      "name": "ガーリッシュ・ティアーズ"
+      "name": "ガーリッシュ・ティアーズ",
+      "target": "1人"
     },
     "Pirika Crackle-Static": {
-      "name": "ピリカ・パッチポケット"
+      "name": "ピリカ・パッチポケット",
+      "target": "触れた相手"
     },
     "Pure Crystalight": {
-      "name": "ピュア・クリスタルライト"
+      "name": "ピュア・クリスタルライト",
+      "target": "道具1つ"
     },
     "Rainbow Drop Bridge": {
-      "name": "レインボードロップス・ブリッジ"
+      "name": "レインボードロップス・ブリッジ",
+      "target": "空間"
     },
     "Remove Touch": {
-      "name": "リムーブ・タッチ"
+      "name": "リムーブ・タッチ",
+      "target": "1人"
     },
     "Replica": {
-      "name": "レプリカ"
+      "name": "レプリカ",
+      "target": "アイテム1つ"
     },
     "Resurrection Kiss": {
-      "name": "リザレクション・キス"
+      "name": "リザレクション・キス",
+      "target": "1人"
     },
     "Rin-Rin Relaxing Orchestra": {
-      "name": "リン・リラックスオーケストラ"
+      "name": "リン・リラックスオーケストラ",
+      "target": "聞こえる者すべて"
     },
     "Rose Fever Scatter": {
-      "name": "ローズフィーバー・スキャッター"
+      "name": "ローズフィーバー・スキャッター",
+      "duration": "治るまで"
     },
     "Round Reflection": {
-      "name": "ラウンド・リフレクション"
+      "name": "ラウンド・リフレクション",
+      "target": "1人"
     },
     "Safety Zero": {
-      "name": "セーフティ・ゼロ"
+      "name": "セーフティ・ゼロ",
+      "target": "1人"
     },
     "Scarlet Passion": {
-      "name": "スカーレット・パッション"
+      "name": "スカーレット・パッション",
+      "target": "1人"
     },
     "Seven Fortune Frigate": {
-      "name": "セブンフォーチュン・フリゲート"
+      "name": "セブンフォーチュン・フリゲート",
+      "target": "さまざま"
     },
     "Shooting Star": {
-      "name": "シューティング・スター"
+      "name": "シューティング・スター",
+      "target": "1人"
     },
     "Snowball Storm": {
       "name": "スノウボール・ストーム"
     },
     "Spirit of Obon": {
-      "name": "ショウリョウウマ"
+      "name": "ショウリョウウマ",
+      "target": "1人"
     },
     "Spring's Daybreak": {
-      "name": "スプリング：デイブレイク"
+      "name": "スプリング：デイブレイク",
+      "target": "1人"
     },
     "Sprout": {
-      "name": "スプラウト"
+      "name": "スプラウト",
+      "target": "1人"
     },
     "Summer's Midnight": {
-      "name": "サマー：ミッドナイト"
+      "name": "サマー：ミッドナイト",
+      "target": "術者"
     },
     "Tanabata's Wish": {
-      "name": "ウィッシュ・ミルキーウェイ"
+      "name": "ウィッシュ・ミルキーウェイ",
+      "target": "紙",
+      "duration": "?"
     },
     "Tastegood Taste": {
-      "name": "テイストグッド・テイスト"
+      "name": "テイストグッド・テイスト",
+      "target": "保存食"
     },
     "The Illness of May": {
-      "name": "メイ・イル"
+      "name": "メイ・イル",
+      "target": "1人",
+      "duration": "治るまで"
     },
     "Type Wild": {
-      "name": "タイプ・ワイルド"
+      "name": "タイプ・ワイルド",
+      "target": "7人まで"
     },
     "Vacation Vitality": {
-      "name": "バケーション・バイタリティ"
+      "name": "バケーション・バイタリティ",
+      "target": "1人"
     },
     "Wake Up and Stand Up": {
       "name": "ウェイクアップ＆スタンドアップ"
@@ -235,7 +310,8 @@
       "name": "フユノネムリ"
     },
     "Winter's Early Morning": {
-      "name": "ウィンター：アーリーモーニング"
+      "name": "ウィンター：アーリーモーニング",
+      "target": "術者のいるエリア"
     }
   }
 }
