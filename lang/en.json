@@ -1,20 +1,15 @@
 {
+  "DOCUMENT": {
+    "Advancement": "Advancement",
+    "AdvancementPl": "Advancements"
+  },
   "TYPES": {
-    "HINTS": {
-      "Actor": {
-        "monster": "An animal or monster that roams the wilderness.",
-        "party": "An organizational actor for displaying overworld position and managing the entire party.",
-        "traveler": "A player character that embarks on a journey through unknown lands."
-      }
-    },
-
     "ActiveEffect": {
       "standard": "Standard Effect",
       "standardPl": "Standard Effects",
       "status": "Status Effect",
       "statusPl": "Status Effects"
     },
-
     "Actor": {
       "monster": "Monster",
       "monsterPl": "Monsters",
@@ -25,7 +20,24 @@
       "traveler": "Traveler",
       "travelerPl": "Travelers"
     },
-
+    "Advancement": {
+      "class": "Class",
+      "classPl": "Classes",
+      "habitat": "Terrain / Weather Specialty",
+      "habitatPl": "Terrain / Weather Specialties",
+      "resource": "Resource Increase",
+      "resourcePl": "Resource Increases",
+      "type": "Type",
+      "typePl": "Types",
+      "statIncrease": "Stat Increase",
+      "statIncreasePl": "Stat Increases",
+      "stats": "Starting Stats",
+      "statsPl": "Starting Stats",
+      "statusImmunity": "Status Immunity",
+      "statusImmunityPl": "Status Immunities",
+      "weapon": "Mastered Weapon",
+      "weaponPl": "Mastered Weapons"
+    },
     "Item": {
       "accessory": "Accessory",
       "accessoryPl": "Accessories",
@@ -56,266 +68,72 @@
       "weapon": "Weapon",
       "weaponPl": "Weapons"
     },
-
     "JournalEntryPage": {
       "reference": "Reference",
       "referencePl": "References"
     }
   },
-
   "RYUUTAMA": {
     "ACTOR": {
       "FIELDS": {},
-
       "CREATURE": {
         "FIELDS": {
-          "condition": {
-            "immunities": {
-              "label": "Status Immunities"
-            },
-            "rationing": {
-              "hint": "This penalty is deducted from all checks as a result of lack of food or water.",
-              "label": "Rationing Penalty"
-            },
-            "shape": {
-              "high": {
-                "hint": "This ability has its die increased by 1 size (to a maximum of 12) when the actor's Condition is 10 or higher.",
-                "label": "Tip-Top Shape"
-              }
-            },
-            "travel": {
-              "label": "Critical Travel Check Bonus"
-            },
-            "value": {
-              "label": "Current Condition"
-            }
-          },
-          "defense": {
-            "modifiers": {
-              "magical": {
-                "label": "Magical"
-              },
-              "physical": {
-                "label": "Physical"
-              }
-            }
-          },
-          "resources": {
-            "mental": {
-              "bonuses": {
-                "flat": {
-                  "hint": "This bonus is added to the maximum MP after all other modifiers.",
-                  "label": "Overall Bonus"
-                },
-                "level": {
-                  "hint": "This bonus is added to the maximum MP for every level the actor has attained.",
-                  "label": "Per Level Bonus"
-                }
-              },
-              "max": {
-                "hint": "The base MP maximum prior to any modifiers.",
-                "label": "Base Maximum"
-              },
-              "spent": {
-                "label": "Spent"
-              }
-            },
-            "stamina": {
-              "bonuses": {
-                "flat": {
-                  "hint": "This bonus is added to the maximum HP after all other modifiers.",
-                  "label": "Overall Bonus"
-                },
-                "level": {
-                  "hint": "This bonus is added to the maximum HP for every level the actor has attained.",
-                  "label": "Per Level Bonus"
-                }
-              },
-              "max": {
-                "hint": "The base HP maximum prior to any modifiers.",
-                "label": "Base Maximum"
-              },
-              "spent": {
-                "label": "Spent"
-              }
-            }
-          }
+          "condition.immunities.label": "Status Immunities",
+          "condition.rationing.hint": "This penalty is deducted from all checks as a result of lack of food or water.",
+          "condition.rationing.label": "Rationing Penalty",
+          "condition.shape.high.hint": "This ability has its die increased by 1 size (to a maximum of 12) when the actor's Condition is 10 or higher.",
+          "condition.shape.high.label": "Tip-Top Shape",
+          "condition.travel.label": "Critical Travel Check Bonus",
+          "condition.value.label": "Current Condition",
+          "defense.modifiers.magical.label": "Magical",
+          "defense.modifiers.physical.label": "Physical",
+          "resources.mental.bonuses.flat.hint": "This bonus is added to the maximum MP after all other modifiers.",
+          "resources.mental.bonuses.flat.label": "Overall Bonus",
+          "resources.mental.bonuses.level.hint": "This bonus is added to the maximum MP for every level the actor has attained.",
+          "resources.mental.bonuses.level.label": "Per Level Bonus",
+          "resources.mental.max.hint": "The base MP maximum prior to any modifiers.",
+          "resources.mental.max.label": "Base Maximum",
+          "resources.mental.spent.label": "Spent",
+          "resources.stamina.bonuses.flat.hint": "This bonus is added to the maximum HP after all other modifiers.",
+          "resources.stamina.bonuses.flat.label": "Overall Bonus",
+          "resources.stamina.bonuses.level.hint": "This bonus is added to the maximum HP for every level the actor has attained.",
+          "resources.stamina.bonuses.level.label": "Per Level Bonus",
+          "resources.stamina.max.hint": "The base HP maximum prior to any modifiers.",
+          "resources.stamina.max.label": "Base Maximum",
+          "resources.stamina.spent.label": "Spent"
         }
       },
-
       "PARTY": {
         "FIELDS": {},
-
-        "PLACE_MEMBERS": {
-          "createCombatants": "Create Combatants",
-          "createCombatantsHint": "Create combatants for an encounter for each spawned token.",
-          "legendCombat": "Combat",
-          "legendMembers": "Members",
-          "legendPlacement": "Placement",
-          "notification": "Place Party Member: {name} ...",
-          "notificationDone": "Placed All Party Members!",
-          "partyMembers": "Party Members Location",
-          "selectArea": "Select Area",
-          "selectAreaHint": "Spawn the tokens randomly within a selected area instead of manual positioning of each party member.",
-          "title": "Place Members: {name}"
-        },
-
         "actorOwner": "Owner",
         "placeMembers": "Place Members",
-        "rationsHintEmptyA": "The party currently has no accumulated rations. To add rations (food, water, and animal feed) to the party, configure any container on a party member.",
-        "rationsHintEmptyB": "Any rations stored in containers on party members will be displayed here and can be removed via this shared sheet as well.",
-        "rationsHintMissingFeed": "The party has no accumulated animal feed. Animals require animal feed each day.",
-        "rationsHintMissingFood": "The party has no accumulated rations of food.",
-        "rationsHintMissingWater": "The party has no accumulated rations of water."
+        "removeRation": "Remove Ration"
       },
-
       "RYUUJIN": {
         "FIELDS": {}
       },
-
       "MONSTER": {
-        "FIELDS": {
-          "attack": {
-            "accuracy": {
-              "bonus": {
-                "label": "Bonus"
-              }
-            },
-            "damage": {
-              "bonus": {
-                "label": "Bonus"
-              },
-              "die": {
-                "label": "Ability"
-              }
-            }
-          },
-          "description": {
-            "special": {
-              "name": {
-                "label": "Special Ability"
-              }
-            },
-            "value": {
-              "label": "Description"
-            }
-          },
-          "details": {
-            "category": {
-              "label": "Monster Category"
-            },
-            "dragonica": {
-              "label": "Dragonica No."
-            },
-            "level": {
-              "label": "Level"
-            }
-          },
-          "environment": {
-            "season": {
-              "label": "Season"
-            }
-          },
-          "initiative": {
-            "value": {
-              "label": "Initiative"
-            }
-          }
-        },
-
-        "ATTACK": {
-          "abilities": "Abilities",
-          "accuracy": "Accuracy",
-          "damage": "Damage",
-          "defaultAbility": "Default ({ability})",
-          "groupAbility": "Ability",
-          "groupFaces": "Faces",
-          "title": "Configure Attack: {name}"
-        },
-
-        "CATEGORIES": {
-          "demon": "Demon",
-          "demonstone": "Demonstone",
-          "intelligent": "Intelligent Race",
-          "magical": "Magical Creature",
-          "phantomBeast": "Phantom Beast",
-          "phantomPlant": "Phantom Plant",
-          "undead": "Undead"
-        },
-
+        "FIELDS": {},
         "armor": "Armor",
+        "physical": "Phys",
+        "magical": "Mag",
         "baseArmor": "Base Armor",
-        "category": "Category: {category}",
         "configureAttack": "Configure Attack",
-        "dragonica": "Dragonica No. {number}",
         "effectDuration": "Duration",
         "effectSource": "Source",
-        "inventory": "Inventory",
-        "level": "Level {level}",
-        "magical": "Mag",
-        "monsterDetails": "Monster Details",
-        "physical": "Phys",
-        "season": "Season: {season}",
-        "specialAbility": "Special Ability"
+        "inventory": "Inventory"
       },
-
       "TRAVELER": {
-        "FIELDS": {
-          "background": {
-            "appearance": {
-              "label": "Appearance"
-            },
-            "hometown": {
-              "label": "Hometown / Reason for Travel"
-            },
-            "notes": {
-              "label": "Notes"
-            }
-          },
-          "details": {
-            "exp": {
-              "label": "EXP"
-            },
-            "level": {
-              "label": "Level"
-            }
-          },
-          "fumbles": {
-            "value": {
-              "label": "Fumble Points"
-            }
-          },
-          "gold": {
-            "value": {
-              "label": "Gold"
-            }
-          }
-        },
-
-        "TAGS": {
-          "dragonFavor": "Favor of the Seasonal Dragons: {season}",
-          "masteredWeapon": "Mastered Weapon: {weapon}",
-          "specialtyTerrain": "Terrain Specialty: {terrain}",
-          "specialtyWeather": "Weather Specialty: {weather}"
-        },
-
+        "FIELDS": {},
         "noteTabs": {
           "appearance": "Appearance",
           "hometown": "Hometown / Reason for Travel",
           "notes": "Notes"
         },
-
-        "TYPES": {
-          "attack": "Attack Type",
-          "magic": "Magic Type",
-          "technical": "Technical Type"
-        },
-
-        "abilities": "Abilities",
         "baseDefensePoints": "Base Defense Points",
-        "browseSpells": "(Click to browse {category}.)",
         "capacity": "Capacity",
-        "conditionHigh": "Tip-Top Shape: {ability}",
+        "conditionHigh": "Bonus: {ability}",
+        "conditionHighTooltip": "Tip-Top Shape",
         "conditionLow": "Out of Shape",
         "damageReductionMagical": "Magical: {value}",
         "damageReductionPhysical": "Physical: {value}",
@@ -327,14 +145,9 @@
         "imageColor": "Image color",
         "incantationLearned": "Learned Incantation Spells",
         "incantationSpells": "Incantations",
-        "increaseAbility": "Increase {ability}",
         "initiative": "Initiative: {value}",
-        "level": "Level {level}",
-        "otherSkills": "Other Skills",
-        "rollCondition": "Roll Condition Check",
-        "seasonAffinity": "You have affinity with {category}.",
-        "shieldDodge": "Shield Dodge Value: {value}",
-        "skillSectionLabel": "{name} Skills"
+        "seasonAffinity": "Affinity",
+        "shieldDodge": "Shield Dodge Value: {value}"
       },
 
       "TABS": {
@@ -348,7 +161,6 @@
         "skills": "Skills",
         "spells": "Magic"
       },
-
       "CONTEXT": {
         "EFFECT": {
           "edit": "Edit Effect",
@@ -356,7 +168,6 @@
           "disable": "Disable Effect",
           "enable": "Enable Effect"
         },
-
         "ITEM": {
           "assignSpecialAbility": "Special Ability",
           "castSpell": "Cast Spell",
@@ -365,9 +176,20 @@
           "equip": "Equip Item",
           "unequip": "Unequip Item",
           "view": "View Item"
+        },
+        "MISC": {
+          "classTag": "Class: {name}"
         }
       },
-
+      "TAGS": {
+        "category": "Category: {category}",
+        "dragonica": "Dragonica No. {number}",
+        "level": "Level {level}",
+        "masteredWeapon": "Mastered Weapon: {weapon}",
+        "season": "Season: {season}",
+        "specialtyTerrain": "Terrain Specialty: {terrain}",
+        "specialtyWeather": "Weather Specialty: {weather}"
+      },
       "activeEffects": "Active Effects",
       "condition": "Condition",
       "defenseMagical": "Mag {value}",
@@ -380,7 +202,6 @@
       "HP": "HP",
       "incantationSpells": "Incantation Spells",
       "MP": "MP",
-      "passiveEffects": "Passive Effects",
       "rollAttack": "Roll Attack",
       "rollCheck": "Roll Check",
       "seasonalSpells": "Seasonal Spells",
@@ -391,13 +212,51 @@
       "statusSuppressedS": "S",
       "temporaryEffects": "Temporary Effects"
     },
+    "MONSTER": {
+      "FIELDS": {
+        "attack.accuracy.label": "Accuracy Formula",
+        "attack.damage.label": "Damage Formula",
+        "description.special.name.label": "Special Ability",
+        "description.value.label": "Description",
+        "details.category.label": "Monster Category",
+        "details.dragonica.label": "Dragonica No.",
+        "details.level.label": "Level",
+        "environment.season.label": "Season",
+        "initiative.value.label": "Initiative"
+      },
+      "CATEGORIES": {
+        "demonstone": "Demonstone",
+        "demon": "Demon",
+        "intelligent": "Intelligent Race",
+        "magical": "Magical Creature",
+        "phantomBeast": "Phantom Beast",
+        "phantomPlant": "Phantom Plant",
+        "undead": "Undead"
+      },
+      "specialAbility": "Special Ability",
+      "monsterDetails": "Monster Details"
+    },
+    "TRAVELER": {
+      "FIELDS": {
+        "background.appearance.label": "Appearance",
+        "background.hometown.label": "Hometown / Reason for Travel",
+        "background.notes.label": "Notes",
+        "details.exp.label": "EXP",
+        "details.level.label": "Level",
+        "fumbles.value.label": "Fumble Points",
+        "gold.value.label": "Gold"
+      },
+      "TYPES": {
+        "attack": "Attack Type",
+        "magic": "Magic Type",
+        "technical": "Technical Type"
+      },
+      "abilities": "Abilities",
+      "skillSectionLabel": "{name} Skills",
+      "otherSkills": "Other Skills"
+    },
 
     "ABILITIES": {
-      "CONFIG": {
-        "title": "Configure {ability}: {name}",
-        "base": "Base Value"
-      },
-
       "strength": "Strength",
       "strengthAbbr": "STR",
       "dexterity": "Dexterity",
@@ -405,203 +264,25 @@
       "intelligence": "Intelligence",
       "intelligenceAbbr": "INT",
       "spirit": "Spirit",
-      "spiritAbbr": "SPI"
+      "spiritAbbr": "SPI",
+
+      "CONFIG": {
+        "title": "Configure {ability}: {name}",
+        "base": "Base Value"
+      }
     },
-
-    "ADVANCEMENT": {
-      "FIELDS": {},
-
-      "CLASS": {
-        "FIELDS": {},
-
-        "label": "Configure Class",
-        "selectClass": "Select Class"
-      },
-
-      "DRAGON_FAVOR": {
-        "FIELDS": {
-          "choice": {
-            "chosen": {
-              "label": "Season"
-            }
-          }
-        },
-
-        "label": "Configure Favor of the Seasonal Dragons"
-      },
-
-      "EFFECT": {
-        "FIELDS": {
-          "chosen": {
-            "label": "Options",
-            "hint": "Select the effect that will be granted by the skill."
-          }
-        },
-
-        "label": "Configure Effect"
-      },
-
-      "HABITAT": {
-        "FIELDS": {
-          "choice": {
-            "chosen": {
-              "terrain": {
-                "label": "Terrain Type"
-              },
-              "weather": {
-                "label": "Weather Pattern"
-              }
-            },
-            "type": {
-              "label": "Subtype",
-              "hint": "Choose 1 from the twenty-two types of terrain and weather patterns. You gain a +2 bonus to any rolls involving that terrain or weather."
-            }
-          }
-        },
-
-        "label": "Configure Terrain / Weather Specialty",
-        "optionTerrain": "Terrain",
-        "optionWeather": "Weather"
-      },
-
-      "SKILL": {
-        "label": "Configure Skill",
-        "selectSkill": "Select Skill"
-      },
-
-      "STAT_INCREASE": {
-        "FIELDS": {
-          "choice": {
-            "chosen": {
-              "label": "Chosen Ability",
-              "hint": "Every even level, you can choose one ability from [STR], [DEX], [INT], and [SPI] to increase by 1 die size (to a maximum of d12)."
-            }
-          }
-        },
-
-        "label": "Configure Stat Increase"
-      },
-
-      "RESOURCE": {
-        "FIELDS": {
-          "choice": {
-            "chosen": {
-              "stamina": {
-                "label": "HP"
-              },
-              "mental": {
-                "label": "MP"
-              }
-            }
-          }
-        },
-
-        "hint": "Each level, you gain three points to divide between HP and MP.",
-        "label": "Configure Resource Increase"
-      },
-
-      "STATS": {
-        "FIELDS": {
-          "choice": {
-            "type": {
-              "label": "Ability Score Set",
-              "hint": "Choose your starting ability scores from one of the three sets, arranged the way you prefer between the four abilities."
-            },
-            "chosen": {
-              "strength": {
-                "label": "Strength"
-              },
-              "dexterity": {
-                "label": "Dexterity"
-              },
-              "intelligence": {
-                "label": "Intelligence"
-              },
-              "spirit": {
-                "label": "Spirit"
-              }
-            }
-          }
-        },
-
-        "average": "Average (6, 6, 6, 6)",
-        "label": "Configure Starting Stats",
-        "specialized": "Specialized (4, 4, 8, 8)",
-        "standard": "Standard (4, 6, 6, 8)"
-      },
-
-      "STATUS_IMMUNITY": {
-        "FIELDS": {
-          "choice": {
-            "chosen": {
-              "label": "Chosen Status Effect",
-              "hint": "Choose one of the six status effects. You are immune to that effect from now on."
-            }
-          }
-        },
-
-        "label": "Configure Status Immunity"
-      },
-
-      "TYPE": {
-        "FIELDS": {
-          "choice": {
-            "chosen": {
-              "label": "Chosen Type",
-              "hint": "Choose one of the three archetypes. If you choose one that you already have, the abilities are cumulative."
-            },
-            "magic": {
-              "label": "Seasonal Magic"
-            }
-          }
-        },
-
-        "label": "Configure Type"
-      },
-
-      "WEAPON": {
-        "FIELDS": {
-          "choice": {
-            "chosen": {
-              "label": "Chosen Weapon",
-              "hint": "Choose a weapon category to master. Making an attack with a weapon category that you have not mastered incurs a 1 HP penalty with each attack."
-            }
-          }
-        },
-        "label": "Configure Mastered Weapon"
-      },
-
-      "title": "Level Up: {name} - {nth} Level"
+    "ATTACK": {
+      "title": "Configure Attack: {name}"
     },
-
-    "BROWSER": {
-      "FILTERS": {
-        "herbCategory": "Herb Type",
-        "monsterCategory": "Monster Category",
-        "monsterLevel": "Monster Level",
-        "monsterSeason": "Monster Season",
-        "sources": "Sources",
-        "spellCategory": "Spell Category",
-        "spellLevel": "Spell Level"
-      },
-
-      "noResults": "No results found. Adjust the filters on the left.",
-      "openCompendiumBrowser": "Open Compendium Browser",
-      "selected": "Selected: {value} / {max}",
-      "title": "Ryuutama Compendium Browser"
-    },
-
     "CONDITION": {
       "title": "Configure Condition: {name}",
       "current": "Current Condition"
     },
-
     "DEFENSE": {
       "title": "Configure Defense: {name}",
       "modifiers": "Damage Modifers",
       "modifiersHint": "Modifiers are added to any damage this actor will receive."
     },
-
     "JOURNEY": {
       "TYPES": {
         "travel": "Travel Check",
@@ -609,18 +290,16 @@
         "camping": "Camping Check"
       }
     },
-
     "RESOURCE": {
       "title": "Configure {resource}: {name}",
       "bonuses": "Bonuses",
       "stamina": "HP",
       "mental": "MP"
     },
-
     "SEASONS": {
       "spring": "Spring",
       "summer": "Summer",
-      "fall": "Fall",
+      "autumn": "Autumn",
       "winter": "Winter"
     },
 
@@ -628,198 +307,95 @@
       "CHECK": {
         "grantFumble": "Grant Fumble Point"
       },
-
       "DAMAGE": {
         "FIELDS": {},
-
         "applyDamage": "Apply Damage",
         "defaultRollFlavor": "Damage Roll",
         "rollDamage": "Roll Damage"
       },
-
       "EFFECT": {
         "FIELDS": {},
-
         "applyEffects": "Apply Effects"
       },
-
       "HEALING": {
         "FIELDS": {},
-
         "applyHealing": "Apply Healing",
         "defaultRollFlavor": "Healing Roll"
       },
-
       "warnNoActorFoundForCommand": "You must control a token or have an actor assigned to be able to use this chat command."
     },
+
     "COMBAT": {
       "STANDARD": {
         "FIELDS": {
-          "battlefield": {
-            "backAlly": {
-              "label": "Ally Back Area"
-            },
-            "backEnemy": {
-              "label": "Enemy Back Area"
-            },
-            "front": {
-              "label": "Front Area"
-            }
-          },
-          "objects": {
-            "element": {
-              "name": {
-                "label": "Object Name",
-                "placeholder": "Object"
-              }
-            }
-          }
+          "battlefield.backAlly.label": "Ally Back Area",
+          "battlefield.backEnemy.label": "Enemy Back Area",
+          "battlefield.front.label": "Front Area",
+          "objects.element.name.label": "Object Name",
+          "objects.element.name.placeholder": "Object"
         },
 
         "objects": "Objects"
-      }
+      },
+      "rollDelayed": "Roll Delayed Initiative"
     },
 
     "COMBATANT": {
       "STANDARD": {
         "FIELDS": {
-          "initiative": {
-            "value": {
-              "label": "Delayed Initiative",
-              "hint": "The combatant's initiative will be replaced with this value starting next round. You can use a placeholder value, '@combatant.initiative', to describe the current initiative value."
-            }
-          }
+          "initiative.value.label": "Delayed Initiative",
+          "initiative.value.hint": "The combatant's initiative will be replaced with this value starting next round. You can use a placeholder value, '@combatant.initiative', to describe the current initiative value."
         }
+      }
+    },
+
+    "DAMAGE": {
+      "PROPERTIES": {
+        "damageMental": "Damage MP",
+        "ignoreArmor": "Ignore Armor",
+        "magical": "Magical",
+        "mythril": "Mythril",
+        "orichalcum": "Orichalcum"
       }
     },
 
     "EFFECT": {
       "STATUS": {
         "FIELDS": {
-          "strength": {
-            "bypass": {
-              "hint": "Whether this status effect applies its changes regardless of the Actor's Condition.",
-              "label": "Bypass"
-            },
-            "value": {
-              "hint": "The strength of the status effect determines how likely a character is to succumb to it.",
-              "label": "Strength"
-            }
-          }
+          "strength.bypass.hint": "Whether this status effect applies its changes regardless of the Actor's Condition.",
+          "strength.bypass.label": "Bypass",
+          "strength.value.hint": "The strength of the status effect determines how likely a character is to succumb to it.",
+          "strength.value.label": "Strength"
         },
-
-        "configureStrength": "Configure Strength",
+        "HUD_APPLY": {
+          "title": "Configure Strength"
+        },
         "noActors": "No controlled tokens' actors were valid for application of this status."
-      },
-
-      "unableToDeleteDueToDependents": "Unable to delete effect {effect} as it has dependents that no active user are able to remove.",
-      "willAlsoDeleteDependents": "Removing this Active Effect will also remove dependent effects, items, and regions."
+      }
     },
 
     "HABITAT": {
-      "CONTEXT": {
-        "viewFullImage": "View Full Image"
-      },
-
       "noPrimaryParty": "No primary party has been assigned.",
       "openParty": "Display Party",
-      "targetNumber": "Target Number: {number}"
+      "targetNumber": "Target Number: {number}",
+      "CONTEXT": {
+        "viewFullImage": "View Full Image"
+      }
     },
 
     "ITEM": {
       "FIELDS": {
-        "identifier": {
-          "label": "Identifier",
-          "hint": "A unique identifier for this item. Two items with the same identifier are, for all intents and purposes, considered to be the same item."
-        }
+        "identifier.label": "Identifier",
+        "identifier.hint": "A unique identifier for this item. Two items with the same identifier are, for all intents and purposes, considered to be the same item."
       },
-
-      "ACTIONS": {
-        "FIELDS": {
-          "damage": {
-            "formula": {
-              "label": "Formula",
-              "placeholder": "E.g. '@stats.spirit'"
-            },
-            "properties": {
-              "label": "Properties"
-            }
-          },
-          "healing": {
-            "formula": {
-              "label": "Formula",
-              "placeholder": "E.g. '@stats.spirit'"
-            },
-            "properties": {
-              "label": "Properties"
-            },
-            "types": {
-              "label": "Types",
-              "hint": "Whether this restores HP, MP, or both."
-            }
-          },
-          "effects": {
-            "uuids": {
-              "label": "Primary Effect",
-              "hint": "The effect that will be applied. If multiple effects are referenced here, you choose one effect when applying."
-            },
-            "self": {
-              "label": "Apply to Self",
-              "hint": "If checked, the primary effect and riders are immediately granted to the actor using this item without requiring their selection."
-            },
-            "riders": {
-              "items": {
-                "label": "Rider Items",
-                "hint": "Riders will be granted to the target in addition to the primary effect and will be removed when the primary effect is removed."
-              }
-            }
-          }
-        },
-
-        "HEALOPTIONS": {
-          "stamina": "HP",
-          "mental": "MP"
-        },
-
-        "WARNINGS": {
-          "effectPack": "The ActiveEffect must exist in a Compendium.",
-          "itemPack": "The Item must exist in a Compendium.",
-          "itemType": "An Item of type '{type}' cannot be linked to a granted effect."
-        },
-
-        "effectApplied": "Applied Effects",
-        "damage": "Damage",
-        "durationEffectName": "Duration: {item}",
-        "durationHint": "A duration will override the default duration of the Primary Effect. If a Primary Effect is omitted, a more generic effect is created to track the duration.",
-        "durationLabel": "Duration",
-        "healing": "Healing",
-        "selectEffect": "Select Effect",
-        "selectEffectHint": "Select which option to apply.",
-        "statuses": "Statuses",
-        "statusesHint": "Configure statuses that are applied by this item."
-      },
-
       "CONTEXT": {
         "EFFECT": {
           "edit": "Edit Effect",
           "delete": "Delete Effect",
           "disable": "Disable Effect",
-          "enable": "Enable Effect"
-        },
-
-        "ITEM": {
-          "delete": "Delete Item",
-          "edit": "Edit Item",
-          "view": "View Item",
-          "remove": "Remove Item"
+          "enable":"Enable Effect"
         }
       },
-
-      "CREATE_GROUP": {
-        "travelingGear": "Traveling Gear",
-        "weaponsArmor": "Weapons & Armor"
-      },
-
       "MODIFIERS": {
         "beautiful": "Beautiful",
         "broken": "Broken",
@@ -838,81 +414,41 @@
         "used": "Used",
         "walking": "Walking"
       },
-
       "SIZES": {
         "size1": "Size 1",
         "size3": "Size 3",
         "size5": "Size 5"
       },
-
       "TABS": {
-        "actionDamage": "Damage",
-        "actionEffects": "Effects",
-        "actionHealing": "Healing",
         "actions": "Actions",
         "details": "Details",
         "effects": "Effects",
         "identity": "Identity"
       },
-
-      "EQUIPPABLE": {
+      "ACTIONS": {
         "FIELDS": {
-          "price": {
-            "value": {
-              "label": "Gold Value"
-            }
-          },
-          "size": {
-            "value": {
-              "label": "Size"
-            }
-          },
-          "durability": {
-            "spent": {
-              "label": "Spent"
-            }
-          }
-        }
-      },
-
-      "GEAR": {
-        "FIELDS": {
-          "gear": {
-            "custom": {
-              "label": "Requirements",
-              "hint": "When the check bonus from this item applies."
-            }
-          }
+          "damage.formula.label": "Formula",
+          "damage.properties.label": "Properties",
+          "healing.formula.label": "Formula",
+          "healing.properties.label": "Properties"
         },
-
-        "checkBonuses": "Check Bonuses"
+        "damage": "Damage",
+        "healing": "Healing"
       },
+      "activeEffects": "Active",
+      "defenses": "Defenses",
+      "description": "Description",
+      "details": "Details",
+      "disabledEffects": "Inactive",
+      "durability": "Durability ({value}/{max})",
+      "identifierError": "Invalid identifier.",
 
       "ANIMAL": {
         "FIELDS": {
-          "capacity": {
-            "max": {
-              "label": "Carrying Capacity"
-            },
-            "riders": {
-              "label": "Max Riders"
-            }
-          },
-          "category": {
-            "value": {
-              "label": "Animal Type"
-            }
-          },
-          "price": {
-            "value": {
-              "label": "Gold Value"
-            }
-          }
-        },
-
-        "CATEGORYGROUP": {
-          "pack": "Pack",
-          "riding": "Riding"
+          "capacity.max.label": "Carrying Capacity",
+          "capacity.riders.label": "Max Riders",
+          "category.value.label": "Animal Type",
+          "price.value.label": "Gold Value"
         },
 
         "MODIFIERS": {
@@ -933,99 +469,33 @@
           "pet": "Pet Animal"
         },
 
-        "configuration": "Animal Configuration",
-        "contents": "Contents",
-        "deleteDialogLabel": "Delete Contents",
-        "deleteDialogHint": "{name} is carrying contents, and deleting it will also delete the {items} items."
-      },
-
-      "ARMOR": {
-        "FIELDS": {
-          "armor": {
-            "penalty": {
-              "label": "Penalty"
-            },
-            "defense": {
-              "label": "Defense Points"
-            }
-          }
-        }
+        "configuration": "Animal Configuration"
       },
 
       "CLASS": {
         "FIELDS": {
-          "skills": {
-            "label": "Skills",
-            "hint": "Enter uuids of Skill items that will be granted when this class is chosen."
-          }
+          "skills.label": "Skills",
+          "skills.hint": "Enter uuids of Skill items that will be granted when this class is chosen."
         },
-
-        "creationWarning": "A class item can only be created on an actor via advancement.",
-        "dropSkill": "Drop a Skill item here.",
         "skills": "Skills",
-        "unknownSkill": "Unknown Skill"
+        "creationWarning": "A class item can only be created on an actor via advancement."
       },
 
       "CONTAINER": {
         "FIELDS": {
-          "capacity": {
-            "max": {
-              "label": "Item Capacity"
-            },
-            "water": {
-              "label": "Water Capacity"
-            }
-          },
-          "price": {
-            "value": {
-              "label": "Gold Value"
-            }
-          },
-          "size": {
-            "value": {
-              "label": "Size"
-            }
-          }
+          "capacity.max.label": "Can Hold"
         },
-
-        "PROPERTIES": {
-          "waterContainer": "Water Container"
-        },
-
-        "capacity": "Capacity",
-        "contents": "Contents",
-        "deleteDialogLabel": "Delete Contents",
-        "deleteDialogHint": "This container has contents inside it, and deleting it will also delete the {items} items and {rations} rations contained within."
+        "capacity": "Capacity"
       },
 
       "HERB": {
         "FIELDS": {
-          "category": {
-            "value": {
-              "label": "Type"
-            }
-          },
-          "description": {
-            "effect": {
-              "label": "Use"
-            }
-          },
-          "price": {
-            "value": {
-              "label": "Gold Value"
-            }
-          },
-          "terrain": {
-            "level": {
-              "label": "Terrain Level"
-            },
-            "type": {
-              "label": "Specific Terrain"
-            },
-            "details": {
-              "label": "Terrain Details"
-            }
-          }
+          "category.value.label": "Type",
+          "description.effect.label": "Use",
+          "price.value.label": "Gold Value",
+          "terrain.level.label": "Terrain Level",
+          "terrain.type.label": "Specific Terrain",
+          "terrain.details.label": "Terrain Details"
         },
 
         "CATEGORIES": {
@@ -1041,103 +511,36 @@
         "terrainLevel5": "5th-level terrain",
         "specificTerrain": "Specific Terrain",
         "anyTerrain": "Any Terrain",
+
         "configuration": "Herb Details"
       },
 
-      "SHIELD": {
-        "FIELDS": {
-          "armor": {
-            "penalty": {
-              "label": "Penalty"
-            },
-            "defense": {
-              "label": "Defense Points"
-            },
-            "dodge": {
-              "label": "Shield Dodge Value"
-            }
-          }
-        }
-      },
-
       "SKILL": {
-        "FIELDS": {
-          "advancement": {
-            "effects": {
-              "amount": {
-                "label": "Effects"
-              }
-            },
-            "skills": {
-              "amount": {
-                "label": "Skills",
-                "hint": "When this skill is added via advancement, how many additional skills can be chosen? Each additional skill will have a lessened benefit."
-              }
-            }
-          }
-        },
-
-        "advancement": "Advancement"
+        "FIELDS": {}
       },
 
       "SPELL": {
         "FIELDS": {
-          "category": {
-            "season": {
-              "label": "Magic Season"
-            },
-            "value": {
-              "label": "Type"
-            }
-          },
-          "spell": {
-            "activation": {
-              "cast": {
-                "label": "Casting Time"
-              },
-              "mental": {
-                "label": "MP Cost"
-              }
-            },
-            "duration": {
-              "custom": {
-                "placeholder": "Special duration"
-              }
-            },
-            "level": {
-              "label": "Spell Level"
-            },
-            "range": {
-              "value": {
-                "label": "Range"
-              }
-            },
-            "target": {
-              "custom": {
-                "label": "Targeting Details",
-                "placeholder": "E.g. '1 person'"
-              },
-              "type": {
-                "label": "Target"
-              }
-            }
-          }
+          "category.season.label": "Magic Season",
+          "category.value.label": "Type",
+          "spell.activation.cast.label": "Casting Time",
+          "spell.activation.mental.label": "MP Cost",
+          "spell.level.label": "Spell Level",
+          "spell.range.value.label": "Range",
+          "spell.target.custom.label": "Targets"
         },
-
         "ACTIVATION": {
           "normal": "Normal Spell",
           "ritual": "Ritual"
         },
-
         "CATEGORIES": {
           "incantation": "Incantation Magic",
           "spring": "Spring Magic",
           "summer": "Summer Magic",
-          "fall": "Fall Magic",
+          "autumn": "Autumn Magic",
           "winter": "Winter Magic",
           "seasonal": "Seasonal Magic"
         },
-
         "DURATION": {
           "days": "Days",
           "hours": "Hours",
@@ -1148,13 +551,11 @@
           "rounds": "Rounds",
           "special": "Special"
         },
-
         "LEVEL": {
           "low": "Low Level Spell",
           "mid": "Mid Level Spell",
           "high": "High Level Spell"
         },
-
         "RANGE": {
           "allAreas": "All areas",
           "any": "Any",
@@ -1163,28 +564,19 @@
           "touch": "Touch",
           "special": "Special"
         },
-
-        "TARGET": {
-          "allAreas": "All Areas",
-          "area": "1 Area",
-          "special": "Special"
-        },
-
         "activation": "Activation",
         "configuration": "Spell Configuration",
         "costLabel": "{mp} MP",
         "duration": "Duration",
         "durationLabel": "{units} {type}",
+        "specialDuration": "Special duration",
+        "targetPlaceholder": "E.g. '1 person'",
         "timing": "Spell Timing"
       },
 
       "WEAPON": {
         "FIELDS": {
-          "category": {
-            "value": {
-              "label": "Category"
-            }
-          }
+          "category.value.label": "Category"
         },
 
         "TYPES": {
@@ -1207,34 +599,133 @@
         "weaponConfiguration": "Weapon Configuration",
         "weaponAccuracy": "Accuracy",
         "weaponDamage": "Damage"
-      },
-
-      "activeEffects": "Active",
-      "defenses": "Defenses",
-      "description": "Description",
-      "details": "Details",
-      "disabledEffects": "Inactive",
-      "durability": "Durability ({value}/{max})",
-      "identifierError": "Invalid identifier."
+      }
     },
-
-    "PACKS": {
-      "ACTORS": "Actors",
-      "CLASSES": "Classes",
-      "EFFECTS": "Effects",
-      "ITEMS": "Items",
-      "SPELLS": "Spells",
-      "TABLES": "Tables"
+    "GEAR": {
+      "FIELDS": {
+        "gear.custom.label": "Requirements",
+        "gear.custom.hint": "When the check bonus from this item applies."
+      },
+      "checkBonuses": "Check Bonuses"
+    },
+    "PHYSICAL": {
+      "FIELDS": {
+        "price.value.label": "Gold Value",
+        "size.value.label": "Size",
+        "durability.spent.label": "Spent"
+      }
+    },
+    "ACCESSORY": {},
+    "ARMOR": {
+      "FIELDS": {
+        "armor.penalty.label": "Penalty",
+        "armor.defense.label": "Defense Points"
+      }
+    },
+    "CAPE": {},
+    "SHIELD": {
+      "FIELDS": {
+        "armor.penalty.label": "Penalty",
+        "armor.defense.label": "Defense Points",
+        "armor.dodge.label": "Shield Dodge Value"
+      }
     },
 
     "PAGE": {
       "REFERENCE": {
         "FIELDS": {
-          "tooltip": {
-            "label": "Tooltip"
-          }
+          "tooltip.label": "Tooltip"
         }
       }
+    },
+
+    "PSEUDO": {
+      "FIELDS": {
+        "name.label": "Name",
+        "img.label": "Image Path"
+      },
+
+      "ADVANCEMENT": {
+        "FIELDS": {},
+        "configureTitle": "Configure {name}",
+        "title": "Level Up: {name} - {nth} Level",
+
+        "CLASS": {
+          "FIELDS": {
+            "choice.chosen.label": "Class Item"
+          }
+        },
+
+        "HABITAT": {
+          "FIELDS": {
+            "choice.chosen.terrain.label": "Terrain Type",
+            "choice.chosen.weather.label": "Weather Pattern",
+            "choice.type.label": "Subtype"
+          },
+          "optionTerrain": "Terrain",
+          "optionWeather": "Weather",
+          "hint": "Choose 1 from the twenty-two types of terrain and weather patterns. You gain a +2 bonus to any rolls involving that terrain or weather."
+        },
+
+        "INCREASE": {
+          "FIELDS": {
+            "choice.chosen.label": "Chosen Ability"
+          },
+          "hint": "Every even level, you can choose one ability from [STR], [DEX], [INT], and [SPI] to increase by 1 die size (to a maximum of d12)."
+        },
+
+        "RESOURCE": {
+          "FIELDS": {
+            "choice.chosen.stamina.label": "HP",
+            "choice.chosen.mental.label": "MP"
+          },
+          "hint": "Each level, you gain three points to divide between HP and MP."
+        },
+
+        "STATS": {
+          "FIELDS": {
+            "choice.type.label": "Ability Score Set",
+            "choice.chosen.strength.label": "Strength",
+            "choice.chosen.dexterity.label": "Dexterity",
+            "choice.chosen.intelligence.label": "Intelligence",
+            "choice.chosen.spirit.label": "Spirit"
+          },
+          "average": "Average (6, 6, 6, 6)",
+          "standard": "Standard (4, 6, 6, 8)",
+          "specialized": "Specialized (4, 4, 8, 8)",
+          "hint": "Choose your starting ability scores from one of the three sets, arranged the way you prefer between the four abilities."
+        },
+
+        "STATUS": {
+          "FIELDS": {
+            "choice.chosen.label": "Chosen Status Effect"
+          },
+          "hint": "Choose one of the six status effects. You are immune to that effect from now on."
+        },
+
+        "TYPE": {
+          "FIELDS": {
+            "choice.chosen.label": "Chosen Type",
+            "choice.magic.label": "Seasonal Magic"
+          },
+          "hint": "Choose one of the three character types. If you choose one that you already have, the abilities are cumulative."
+        },
+
+        "WEAPON": {
+          "FIELDS": {
+            "choice.chosen.label": "Chosen Weapon"
+          },
+          "hint": "Choose a weapon type to master. Making an attack with a weapon type that you have not mastered incurs a 1 HP penalty with each attack."
+        }
+      }
+    },
+
+    "PACKS": {
+      "ACTORS": "Actors",
+      "CLASSES": "Classes",
+      "ITEMS": "Items",
+      "SPELLS": "Spells",
+      "TABLES": "Tables"
     },
 
     "RATIONS": {
@@ -1243,14 +734,12 @@
         "regular": "Regular",
         "delicious": "Delicious"
       },
-
       "TYPE": {
         "animalFeed": "Animal Feed",
         "food": "Food",
         "ration": "Ration",
         "water": "Water"
       },
-
       "rationLabel": "{prefix} {type}"
     },
 
@@ -1262,22 +751,11 @@
     },
 
     "ROLL": {
-      "DAMAGE": {
-        "PROPERTIES": {
-          "damageMental": "Damage MP",
-          "ignoreArmor": "Ignore Armor",
-          "magical": "Magical",
-          "mythril": "Mythril",
-          "orichalcum": "Orichalcum"
-        }
-      },
-
       "WARNING": {
         "fumblesUnavailable": "{name} does not have any Fumble Points available.",
         "mentalUnavailable": "{name} does not have any MP available.",
         "staminaUnavailable": "{name} does not have any HP available."
       },
-
       "TYPES": {
         "accuracy": "Accuracy Check",
         "check": "Check",
@@ -1287,7 +765,6 @@
         "journey": "Journey Check",
         "magic": "Magic Check"
       },
-
       "abilities": "Abilities",
       "concentration": "Concentration",
       "conditionRemoveStatuses": "Remove Statuses",
@@ -1312,52 +789,34 @@
       "weaponBroken": "{weapon} (Broken)"
     },
 
-    "SHEETS": {
-      "ACTOR": {
-        "MonsterSheet": "Ryuutama Monster Sheet",
-        "PartySheet": "Ryuutama Party Sheet",
-        "TravelerSheet": "Ryuutama Traveler Sheet"
-      },
+    "SETTINGS": {},
 
-      "COMBATANT": {
-        "CombatantSheet": "Ryuutama Combatant Sheet"
-      },
-
-      "ITEM": {
-        "ItemSheet": "Ryuutama Item Sheet"
-      },
-
-      "PAGE": {
-        "ReferencePageSheet": "Ryuutama Reference Page Sheet"
-      },
-
+    "SHEET": {
       "openSourceConfig": "Show Source Config",
       "toggleEditMode": "Toggle Edit Mode"
+    },
+
+    "SHEETS": {
+      "CombatantSheet": "Ryuutama Combatant Sheet",
+      "ItemSheet": "Ryuutama Item Sheet",
+      "MonsterSheet": "Ryuutama Monster Sheet",
+      "PartySheet": "Ryuutama Party Sheet",
+      "ReferencePageSheet": "Ryuutama Reference Page Sheet",
+      "TravelerSheet": "Ryuutama Traveler Sheet"
     },
 
     "SIDEBAR": {
       "ACTORS": {
         "contextMenuAssignPrimaryParty": "Assign Primary Party",
         "contextMenuRemovePrimaryParty": "Remove Primary Party"
-      },
-
-      "COMBATS": {
-        "contextMenuRollDelayed": "Roll Delayed Initiative"
       }
     },
 
     "SOURCE": {
       "FIELDS": {
-        "source": {
-          "book": {
-            "label": "Book"
-          },
-          "custom": {
-            "label": "Custom"
-          }
-        }
+        "source.book.label": "Book",
+        "source.custom.label": "Custom"
       },
-
       "LONG": "Ryuutama: Natural Fantasy Roleplay",
       "compendiumSource": "Compendium Source",
       "source": "Source",
@@ -1371,6 +830,7 @@
       "exhaustion": "Exhaustion",
       "muddled": "Muddled",
       "shock": "Shock",
+
       "defeated": "Defeated"
     },
 
@@ -1386,23 +846,6 @@
       "desert": "Desert",
       "grassland": "Grassland",
       "highlands": "Highlands"
-    },
-
-    "TOOLTIP": {
-      "accuracy": "Accuracy: {formula}",
-      "capacity": "Capacity: {formula}",
-      "damage": "Damage: {formula}",
-      "defense": "Defense: {formula}",
-      "dodge": "Dodge: {formula}",
-      "duration": "Duration: {formula}",
-      "mastered": "Mastered",
-      "notMastered": "Not Mastered",
-      "penalty": "Penalty: {formula}",
-      "range": "Range: {formula}",
-      "riders": "Riders: {formula}",
-      "target": "Target: {formula}",
-      "terrain": "Terrain: {label}",
-      "waterCapacity": "Water Capacity: {formula}"
     },
 
     "WEATHER": {

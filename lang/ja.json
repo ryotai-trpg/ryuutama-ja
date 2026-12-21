@@ -1,12 +1,5 @@
 {
   "TYPES": {
-    "HINTS": {
-      "Actor": {
-        "monster": "荒野をさまよう動物やモンスターです。",
-        "party": "現在地の表示とパーティ全体の管理に使うキャラクターです。",
-        "traveler": "見知らぬ土地を旅するプレイヤーキャラクターです。"
-      }
-    },
     "ActiveEffect": {
       "standard": "通常効果",
       "standardPl": "通常効果",
@@ -154,161 +147,27 @@
         }
       },
       "PARTY": {
-        "PLACE_MEMBERS": {
-          "createCombatants": "戦闘参加キャラを作成",
-          "createCombatantsHint": "配置したコマごとに、戦闘参加キャラを作成します。",
-          "legendCombat": "戦闘",
-          "legendMembers": "メンバー",
-          "legendPlacement": "配置",
-          "notification": "パーティメンバーを配置: {name} ...",
-          "notificationDone": "パーティメンバーを全員配置しました！",
-          "partyMembers": "パーティメンバーの位置",
-          "selectArea": "範囲を選択",
-          "selectAreaHint": "メンバーを1人ずつ手動で配置する代わりに、選択した範囲内へコマをランダムに配置します。",
-          "title": "メンバーを配置: {name}"
-        },
         "actorOwner": "所有者",
         "placeMembers": "メンバーを配置",
-        "rationsHintEmptyA": "パーティには食料などの蓄えがありません。食料、水、動物のエサを追加するには、パーティメンバーが持つ容器を設定してください。",
-        "rationsHintEmptyB": "パーティメンバーの容器に入っている食料、水、動物のエサがここに表示されます。この共有シートから取り除くこともできます。",
-        "rationsHintMissingFeed": "パーティには動物のエサの蓄えがありません。動物には毎日エサが必要です。",
-        "rationsHintMissingFood": "パーティには食料の蓄えがありません。",
-        "rationsHintMissingWater": "パーティには水の蓄えがありません。",
         "removeRation": "食料を取り除く"
       },
       "MONSTER": {
-        "FIELDS": {
-          "attack": {
-            "accuracy": {
-              "bonus": {
-                "label": "ボーナス"
-              }
-            },
-            "damage": {
-              "bonus": {
-                "label": "ボーナス"
-              },
-              "die": {
-                "label": "能力値"
-              }
-            }
-          },
-          "description": {
-            "special": {
-              "name": {
-                "label": "特殊能力"
-              }
-            },
-            "value": {
-              "label": "説明"
-            }
-          },
-          "details": {
-            "category": {
-              "label": "モンスターカテゴリー"
-            },
-            "dragonica": {
-              "label": "ドラコニカNo."
-            },
-            "level": {
-              "label": "レベル"
-            }
-          },
-          "environment": {
-            "season": {
-              "label": "旬"
-            }
-          },
-          "initiative": {
-            "value": {
-              "label": "イニシアティブ"
-            }
-          }
-        },
-        "ATTACK": {
-          "abilities": "能力",
-          "accuracy": "命中",
-          "damage": "ダメージ",
-          "defaultAbility": "デフォルト（{ability}）",
-          "groupAbility": "能力値",
-          "groupFaces": "面数",
-          "title": "攻撃設定: {name}"
-        },
-        "CATEGORIES": {
-          "demon": "妖魔",
-          "demonstone": "魔石",
-          "intelligent": "知的種族",
-          "magical": "魔法生物",
-          "phantomBeast": "幻獣",
-          "phantomPlant": "幻樹",
-          "undead": "不死"
-        },
         "armor": "防護点",
         "baseArmor": "基本防護点",
-        "category": "カテゴリー: {category}",
         "configureAttack": "攻撃設定",
-        "dragonica": "ドラコニカNo. {number}",
         "effectDuration": "効果時間",
         "effectSource": "出典",
         "inventory": "アイテム",
-        "level": "レベル{level}",
         "magical": "魔法",
-        "monsterDetails": "モンスター詳細",
-        "physical": "物理",
-        "season": "旬: {season}",
-        "specialAbility": "特殊能力"
+        "physical": "物理"
       },
       "TRAVELER": {
-        "FIELDS": {
-          "background": {
-            "appearance": {
-              "label": "外見的特徴"
-            },
-            "hometown": {
-              "label": "故郷／旅に出た理由"
-            },
-            "notes": {
-              "label": "MEMO"
-            }
-          },
-          "details": {
-            "exp": {
-              "label": "EXP"
-            },
-            "level": {
-              "label": "レベル"
-            }
-          },
-          "fumbles": {
-            "value": {
-              "label": "1ゾロポイント"
-            }
-          },
-          "gold": {
-            "value": {
-              "label": "ゴールド"
-            }
-          }
-        },
-        "TAGS": {
-          "dragonFavor": "季節の竜の守護: {season}",
-          "masteredWeapon": "習得武器: {weapon}",
-          "specialtyTerrain": "得意な地形: {terrain}",
-          "specialtyWeather": "得意な天候: {weather}"
-        },
         "noteTabs": {
           "appearance": "外見的特徴",
           "hometown": "故郷／旅に出た理由",
           "notes": "MEMO"
         },
-        "TYPES": {
-          "attack": "アタックタイプ",
-          "magic": "マジックタイプ",
-          "technical": "テクニックタイプ"
-        },
-        "abilities": "能力",
         "baseDefensePoints": "基本防護点",
-        "browseSpells": "（クリックして{category}を閲覧）",
         "capacity": "所持サイズ",
         "conditionHigh": "絶好調: {ability}",
         "conditionLow": "絶不調",
@@ -322,14 +181,9 @@
         "imageColor": "イメージカラー",
         "incantationLearned": "習得済みの呪文魔法",
         "incantationSpells": "呪文魔法",
-        "increaseAbility": "{ability}を上昇",
         "initiative": "イニシアティブ: {value}",
-        "level": "レベル{level}",
-        "otherSkills": "その他のスキル",
-        "rollCondition": "コンディション・チェックをロール",
-        "seasonAffinity": "{category}と相性が良い",
+        "seasonAffinity": "相性の良い季節",
         "shieldDodge": "回避力: {value}",
-        "skillSectionLabel": "{name}スキル",
         "conditionHighTooltip": "絶好調"
       },
       "TABS": {
@@ -375,7 +229,6 @@
       "HP": "HP",
       "incantationSpells": "呪文魔法",
       "MP": "MP",
-      "passiveEffects": "常時効果",
       "rollAttack": "攻撃をロール",
       "rollCheck": "チェックをロール",
       "seasonalSpells": "季節魔法",
@@ -409,163 +262,6 @@
       "spirit": "精神",
       "spiritAbbr": "精神"
     },
-    "ADVANCEMENT": {
-      "CLASS": {
-        "label": "クラス設定",
-        "selectClass": "クラスを選択"
-      },
-      "DRAGON_FAVOR": {
-        "FIELDS": {
-          "choice": {
-            "chosen": {
-              "label": "季節"
-            }
-          }
-        },
-        "label": "季節の竜の守護の設定"
-      },
-      "EFFECT": {
-        "FIELDS": {
-          "chosen": {
-            "label": "選択肢",
-            "hint": "このスキルで得られる効果を選択してください。"
-          }
-        },
-        "label": "効果設定"
-      },
-      "HABITAT": {
-        "FIELDS": {
-          "choice": {
-            "chosen": {
-              "terrain": {
-                "label": "地形タイプ"
-              },
-              "weather": {
-                "label": "天候パターン"
-              }
-            },
-            "type": {
-              "label": "サブタイプ",
-              "hint": "22種類の地形と天候パターンから1つを選択してください。その地形や天候に関連するすべてのロールに+2のボーナスを得ます。"
-            }
-          }
-        },
-        "label": "得意な地形／天候の設定",
-        "optionTerrain": "地形",
-        "optionWeather": "天候"
-      },
-      "SKILL": {
-        "label": "スキル設定",
-        "selectSkill": "スキルを選択"
-      },
-      "STAT_INCREASE": {
-        "FIELDS": {
-          "choice": {
-            "chosen": {
-              "label": "選択した能力",
-              "hint": "偶数レベルごとに、[体力]、[敏捷]、[知力]、[精神]から1つの能力を選択し、ダイスサイズを1つ大きくできます（最大d12まで）。"
-            }
-          }
-        },
-        "label": "能力値上昇の設定"
-      },
-      "RESOURCE": {
-        "FIELDS": {
-          "choice": {
-            "chosen": {
-              "stamina": {
-                "label": "HP"
-              },
-              "mental": {
-                "label": "MP"
-              }
-            }
-          }
-        },
-        "hint": "各レベルで、HPとMPに割り振る3点を獲得します。",
-        "label": "リソース増加の設定"
-      },
-      "STATS": {
-        "FIELDS": {
-          "choice": {
-            "type": {
-              "label": "能力値セット",
-              "hint": "3つのセットから1つを選択し、4つの能力値に好きなように割り振って、初期能力値を決定してください。"
-            },
-            "chosen": {
-              "strength": {
-                "label": "体力"
-              },
-              "dexterity": {
-                "label": "敏捷"
-              },
-              "intelligence": {
-                "label": "知力"
-              },
-              "spirit": {
-                "label": "精神"
-              }
-            }
-          }
-        },
-        "average": "平均型（6・6・6・6）",
-        "label": "初期能力値の設定",
-        "specialized": "特化型（4・4・8・8）",
-        "standard": "標準型（4・6・6・8）"
-      },
-      "STATUS_IMMUNITY": {
-        "FIELDS": {
-          "choice": {
-            "chosen": {
-              "label": "選択した状態異常",
-              "hint": "6つの状態異常から1つを選択してください。これ以降、その状態異常にはかからなくなります。"
-            }
-          }
-        },
-        "label": "状態異常への耐性の設定"
-      },
-      "TYPE": {
-        "FIELDS": {
-          "choice": {
-            "chosen": {
-              "label": "選択したタイプ",
-              "hint": "3つのタイプから1つを選んでください。すでに持っているタイプを選んだ場合、能力は累積します。"
-            },
-            "magic": {
-              "label": "季節魔法"
-            }
-          }
-        },
-        "label": "タイプ設定"
-      },
-      "WEAPON": {
-        "FIELDS": {
-          "choice": {
-            "chosen": {
-              "label": "選択した武器",
-              "hint": "習得する武器のカテゴリーを選んでください。習得していないカテゴリーの武器で攻撃すると、攻撃のたびにHPを1点失います。"
-            }
-          }
-        },
-        "label": "習得武器の設定"
-      },
-      "title": "レベルアップ: {name} - {nth}レベル"
-    },
-    "BROWSER": {
-      "FILTERS": {
-        "herbCategory": "ハーブの種類",
-        "monsterCategory": "モンスターカテゴリー",
-        "monsterLevel": "モンスターのレベル",
-        "monsterSeason": "モンスターの旬",
-        "sources": "出典",
-        "spellCategory": "魔法のカテゴリー",
-        "spellLevel": "魔法レベル"
-      },
-      "noResults": "見つかりませんでした。左のフィルターを調整してください。",
-      "openCompendiumBrowser": "辞典ブラウザを開く",
-      "selected": "選択中: {value} / {max}",
-      "title": "りゅうたま辞典ブラウザ"
-    },
     "CONDITION": {
       "title": "コンディション設定: {name}",
       "current": "現在コンディション"
@@ -591,7 +287,6 @@
     "SEASONS": {
       "spring": "春",
       "summer": "夏",
-      "fall": "秋",
       "winter": "冬",
       "autumn": "秋"
     },
@@ -666,14 +361,11 @@
             }
           }
         },
-        "configureStrength": "強度設定",
         "noActors": "操作中コマのキャラクターで、この状態異常を適用できる有効なものはありませんでした。",
         "HUD_APPLY": {
           "title": "強度設定"
         }
-      },
-      "unableToDeleteDueToDependents": "効果「{effect}」を削除できません。付随するものを削除できるユーザーが接続していません。",
-      "willAlsoDeleteDependents": "この効果を削除すると、付随する効果、アイテム、リージョンも削除されます。"
+      }
     },
     "HABITAT": {
       "CONTEXT": {
@@ -694,8 +386,7 @@
         "FIELDS": {
           "damage": {
             "formula": {
-              "label": "計算式",
-              "placeholder": "例）@stats.spirit"
+              "label": "計算式"
             },
             "properties": {
               "label": "特性"
@@ -703,53 +394,15 @@
           },
           "healing": {
             "formula": {
-              "label": "計算式",
-              "placeholder": "例）@stats.spirit"
+              "label": "計算式"
             },
             "properties": {
               "label": "特性"
-            },
-            "types": {
-              "label": "タイプ",
-              "hint": "HP、MP、またはその両方のどれを回復するかを指定します。"
-            }
-          },
-          "effects": {
-            "uuids": {
-              "label": "主効果",
-              "hint": "適用される効果です。複数の効果を指定した場合は、適用時に1つ選びます。"
-            },
-            "self": {
-              "label": "自分に適用",
-              "hint": "チェックすると、対象を選択しなくても、主効果と付随するアイテムがこのアイテムの使用者にすぐ適用されます。"
-            },
-            "riders": {
-              "items": {
-                "label": "付随アイテム",
-                "hint": "主効果とともに対象へ付与され、主効果が削除されると一緒に削除されます。"
-              }
             }
           }
         },
-        "HEALOPTIONS": {
-          "stamina": "HP",
-          "mental": "MP"
-        },
-        "WARNINGS": {
-          "effectPack": "効果は辞典内のものを指定してください。",
-          "itemPack": "アイテムは辞典内のものを指定してください。",
-          "itemType": "「{type}」タイプのアイテムは、付与する効果に関連付けられません。"
-        },
-        "effectApplied": "適用する効果",
         "damage": "ダメージ",
-        "durationEffectName": "効果時間: {item}",
-        "durationHint": "ここで指定した効果時間は、主効果の本来の効果時間より優先されます。主効果を指定しない場合は、効果時間を管理するための汎用の効果が作成されます。",
-        "durationLabel": "効果時間",
-        "healing": "回復",
-        "selectEffect": "効果を選択",
-        "selectEffectHint": "適用するものを選択してください。",
-        "statuses": "状態異常",
-        "statusesHint": "このアイテムが与える状態異常を設定します。"
+        "healing": "回復"
       },
       "CONTEXT": {
         "EFFECT": {
@@ -757,17 +410,7 @@
           "delete": "効果を削除",
           "disable": "効果を無効化",
           "enable": "効果を有効化"
-        },
-        "ITEM": {
-          "delete": "アイテムを削除",
-          "edit": "アイテムを編集",
-          "view": "アイテムを表示",
-          "remove": "アイテムを取り除く"
         }
-      },
-      "CREATE_GROUP": {
-        "travelingGear": "旅装",
-        "weaponsArmor": "武器・防具"
       },
       "MODIFIERS": {
         "beautiful": "美しい",
@@ -793,43 +436,10 @@
         "size5": "サイズ5"
       },
       "TABS": {
-        "actionDamage": "ダメージ",
-        "actionEffects": "効果",
-        "actionHealing": "回復",
         "actions": "アクション",
         "details": "詳細",
         "effects": "効果",
         "identity": "基本情報"
-      },
-      "EQUIPPABLE": {
-        "FIELDS": {
-          "price": {
-            "value": {
-              "label": "価格 (G)"
-            }
-          },
-          "size": {
-            "value": {
-              "label": "サイズ"
-            }
-          },
-          "durability": {
-            "spent": {
-              "label": "消費"
-            }
-          }
-        }
-      },
-      "GEAR": {
-        "FIELDS": {
-          "gear": {
-            "custom": {
-              "label": "条件",
-              "hint": "このアイテムのチェックボーナスが適用される条件。"
-            }
-          }
-        },
-        "checkBonuses": "チェックボーナス"
       },
       "ANIMAL": {
         "FIELDS": {
@@ -852,10 +462,6 @@
             }
           }
         },
-        "CATEGORYGROUP": {
-          "pack": "荷運び用",
-          "riding": "乗用"
-        },
         "MODIFIERS": {
           "baby": "赤ちゃんの",
           "badAttitude": "性格のわるい",
@@ -872,22 +478,7 @@
           "packLarge": "大型の荷運び用動物",
           "pet": "ペット動物"
         },
-        "configuration": "動物設定",
-        "contents": "中身",
-        "deleteDialogLabel": "中身を削除",
-        "deleteDialogHint": "{name}は荷物を運んでいます。削除すると、{items}個のアイテムも削除されます。"
-      },
-      "ARMOR": {
-        "FIELDS": {
-          "armor": {
-            "penalty": {
-              "label": "ペナルティ"
-            },
-            "defense": {
-              "label": "防護点"
-            }
-          }
-        }
+        "configuration": "動物設定"
       },
       "CLASS": {
         "FIELDS": {
@@ -897,38 +488,17 @@
           }
         },
         "creationWarning": "クラスアイテムは、成長によってのみキャラクターに作成できます。",
-        "dropSkill": "ここにスキルをドロップしてください。",
-        "skills": "スキル",
-        "unknownSkill": "不明なスキル"
+        "skills": "スキル"
       },
       "CONTAINER": {
         "FIELDS": {
           "capacity": {
             "max": {
-              "label": "アイテム容量"
-            },
-            "water": {
-              "label": "水の容量"
-            }
-          },
-          "price": {
-            "value": {
-              "label": "価格 (G)"
-            }
-          },
-          "size": {
-            "value": {
-              "label": "サイズ"
+              "label": "容量"
             }
           }
         },
-        "PROPERTIES": {
-          "waterContainer": "水の容器"
-        },
-        "capacity": "容量",
-        "contents": "中身",
-        "deleteDialogLabel": "中身を削除",
-        "deleteDialogHint": "この容器には中身が入っています。削除すると、中のアイテム{items}個と食料など{rations}個も削除されます。"
+        "capacity": "容量"
       },
       "HERB": {
         "FIELDS": {
@@ -973,39 +543,6 @@
         "anyTerrain": "任意の地形",
         "configuration": "ハーブ詳細"
       },
-      "SHIELD": {
-        "FIELDS": {
-          "armor": {
-            "penalty": {
-              "label": "ペナルティ"
-            },
-            "defense": {
-              "label": "防護点"
-            },
-            "dodge": {
-              "label": "回避力"
-            }
-          }
-        }
-      },
-      "SKILL": {
-        "FIELDS": {
-          "advancement": {
-            "effects": {
-              "amount": {
-                "label": "効果"
-              }
-            },
-            "skills": {
-              "amount": {
-                "label": "スキル",
-                "hint": "成長でこのスキルを得たとき、追加で選べるスキルの数です。追加したスキルの効果は弱まります。"
-              }
-            }
-          }
-        },
-        "advancement": "成長"
-      },
       "SPELL": {
         "FIELDS": {
           "category": {
@@ -1025,11 +562,6 @@
                 "label": "消費MP"
               }
             },
-            "duration": {
-              "custom": {
-                "placeholder": "特殊な効果時間"
-              }
-            },
             "level": {
               "label": "魔法レベル"
             },
@@ -1040,10 +572,6 @@
             },
             "target": {
               "custom": {
-                "label": "対象の詳細",
-                "placeholder": "例）1人"
-              },
-              "type": {
                 "label": "対象"
               }
             }
@@ -1057,7 +585,6 @@
           "incantation": "呪文魔法",
           "spring": "春魔法",
           "summer": "夏魔法",
-          "fall": "秋魔法",
           "winter": "冬魔法",
           "seasonal": "季節魔法",
           "autumn": "秋魔法"
@@ -1083,11 +610,6 @@
           "caster": "術者",
           "closeArea": "隣接エリア",
           "touch": "接触",
-          "special": "特殊"
-        },
-        "TARGET": {
-          "allAreas": "全エリア",
-          "area": "1エリア",
           "special": "特殊"
         },
         "activation": "発動",
@@ -1138,7 +660,6 @@
     "PACKS": {
       "ACTORS": "キャラクター",
       "CLASSES": "クラス",
-      "EFFECTS": "効果",
       "ITEMS": "アイテム",
       "SPELLS": "魔法",
       "TABLES": "表"
@@ -1173,15 +694,6 @@
       "title": "ロールを要求"
     },
     "ROLL": {
-      "DAMAGE": {
-        "PROPERTIES": {
-          "damageMental": "MPダメージ",
-          "ignoreArmor": "防御無視",
-          "magical": "魔法的",
-          "mythril": "ミスリル",
-          "orichalcum": "オリハルコン"
-        }
-      },
       "WARNING": {
         "fumblesUnavailable": "{name}は1ゾロポイントがありません。",
         "mentalUnavailable": "{name}はMPがありません。",
@@ -1220,22 +732,6 @@
       "weaponBroken": "{weapon}（壊れた）"
     },
     "SHEETS": {
-      "ACTOR": {
-        "MonsterSheet": "りゅうたまモンスターシート",
-        "PartySheet": "りゅうたまパーティシート",
-        "TravelerSheet": "りゅうたま旅人シート"
-      },
-      "COMBATANT": {
-        "CombatantSheet": "りゅうたま戦闘参加キャラシート"
-      },
-      "ITEM": {
-        "ItemSheet": "りゅうたまアイテムシート"
-      },
-      "PAGE": {
-        "ReferencePageSheet": "りゅうたま参照ページシート"
-      },
-      "openSourceConfig": "出典の設定を表示",
-      "toggleEditMode": "編集モード切替",
       "CombatantSheet": "りゅうたま戦闘参加キャラシート",
       "ItemSheet": "りゅうたまアイテムシート",
       "MonsterSheet": "りゅうたまモンスターシート",
@@ -1247,9 +743,6 @@
       "ACTORS": {
         "contextMenuAssignPrimaryParty": "メインパーティ指定",
         "contextMenuRemovePrimaryParty": "メインパーティ解除"
-      },
-      "COMBATS": {
-        "contextMenuRollDelayed": "遅延イニシアティブをロール"
       }
     },
     "SOURCE": {
@@ -1289,22 +782,6 @@
       "desert": "砂漠",
       "grassland": "草原",
       "highlands": "丘陵"
-    },
-    "TOOLTIP": {
-      "accuracy": "命中: {formula}",
-      "capacity": "容量: {formula}",
-      "damage": "ダメージ: {formula}",
-      "defense": "防護点: {formula}",
-      "dodge": "回避力: {formula}",
-      "duration": "効果時間: {formula}",
-      "mastered": "習得済み",
-      "notMastered": "未習得",
-      "penalty": "ペナルティ: {formula}",
-      "range": "距離: {formula}",
-      "riders": "乗員数: {formula}",
-      "target": "対象: {formula}",
-      "terrain": "地形: {label}",
-      "waterCapacity": "水の容量: {formula}"
     },
     "WEATHER": {
       "blizzard": "猛吹雪",
