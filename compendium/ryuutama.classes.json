@@ -68,7 +68,12 @@
       "name": "修理"
     },
     "Robust": {
-      "name": "頑健"
+      "name": "頑健",
+      "effects": {
+        "Robust": {
+          "name": "頑健"
+        }
+      }
     },
     "Side-Job": {
       "name": "内職"

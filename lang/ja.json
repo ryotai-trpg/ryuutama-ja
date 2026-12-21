@@ -345,7 +345,7 @@
       "defenseMagical": "魔法 {value}",
       "defensePhysical": "物理 {value}",
       "defensePoints": "防護点",
-      "defenseValue": "防護点",
+      "defenseValue": "回避目標値",
       "description": "説明",
       "disabledEffects": "無効",
       "durability": "耐久度",
