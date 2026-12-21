@@ -9,136 +9,180 @@
   },
   "entries": {
     "Accuracy +1": {
-      "name": "命中+1"
+      "name": "命中+1",
+      "description": "<p>命中チェックに+1のボーナスを得る。</p>"
     },
     "Accuracy -2": {
-      "name": "命中-2"
+      "name": "命中-2",
+      "description": "<p>命中チェックに-2のペナルティを受ける。</p>"
     },
     "Autumn's Dusk": {
-      "name": "オータム：ダスク"
+      "name": "オータム：ダスク",
+      "description": "<p>渡り鳥の群れと一緒に、同じ目的地まで飛んでいくことができる。</p>"
     },
     "Beautification": {
-      "name": "プチビューティー"
+      "name": "プチビューティー",
+      "description": "<p>髪型と髪の色が変わり、望んだイメージどおりの化粧が施されている。</p>"
     },
     "Camping +2": {
-      "name": "野営チェック+2"
+      "name": "野営チェック+2",
+      "description": "<p>野営チェックに+2のボーナスを得る。</p>"
     },
     "Condition +1": {
-      "name": "コンディション+1"
+      "name": "コンディション+1",
+      "description": "<p>コンディションに+1のボーナスを得る。</p>"
     },
     "Condition +2": {
-      "name": "コンディション+2"
+      "name": "コンディション+2",
+      "description": "<p>コンディションに+2のボーナスを得る。</p>"
     },
     "Cool Masquerade": {
-      "name": "クール・マスカレイド"
+      "name": "クール・マスカレイド",
+      "description": "<p>精神系の状態異常の影響を受けない。</p>"
     },
     "Crystalight": {
-      "name": "クリスタルライト"
+      "name": "クリスタルライト",
+      "description": "<p>ランタンの明かりと同じくらいの白い光を放っている。</p>"
     },
     "Defense +1": {
-      "name": "防護点+1"
+      "name": "防護点+1",
+      "description": "<p>防護点1を得る(敵の攻撃によるダメージ-1)。</p>"
     },
     "Defense +3": {
-      "name": "防護点+3"
+      "name": "防護点+3",
+      "description": "<p>防護点3を得る(敵の攻撃によるダメージ-3)。</p>"
     },
     "Direction +1": {
-      "name": "方向チェック+1"
+      "name": "方向チェック+1",
+      "description": "<p>方向チェックに+1のボーナスを得る。</p>"
     },
     "Double Attack": {
-      "name": "2回攻撃"
+      "name": "2回攻撃",
+      "description": "<p>1ラウンドに2回攻撃できる。</p>"
     },
     "Dragonfly Wings": {
-      "name": "トンボの羽根"
+      "name": "トンボの羽根",
+      "description": "<p>羽根が生えていて、時速30kmで飛べる。空中でも地上と同じように自由に動ける。戦闘中、この羽根によるボーナスやペナルティはない。</p>"
     },
     "Exhaustion Immunity": {
-      "name": "状態異常への耐性：だるい"
+      "name": "状態異常への耐性：だるい",
+      "description": "<p>状態異常【だるい】の影響を受けない。</p>"
     },
     "Extra Storage +5": {
-      "name": "所持サイズ上限+5"
+      "name": "所持サイズ上限+5",
+      "description": "<p>運べる合計サイズが5増える。</p>"
     },
     "Grave Glacier": {
-      "name": "グレイヴ・グレーシャー"
+      "name": "グレイヴ・グレーシャー",
+      "description": "<p>氷の中に閉じ込められていて、氷が溶けるまで動けない。</p>"
     },
     "HP +1/Level": {
-      "name": "最大HP+1／レベル"
+      "name": "最大HP+1／レベル",
+      "description": "<p>最大HPが1レベルにつき1増える。</p>"
     },
     "HP +5": {
-      "name": "最大HP+5"
+      "name": "最大HP+5",
+      "description": "<p>最大HPが5増える。</p>"
     },
     "Increased Dexterity": {
-      "name": "敏捷上昇"
+      "name": "敏捷上昇",
+      "description": "<p>【敏捷】が1段階上昇している。</p>"
     },
     "Increased Intelligence": {
-      "name": "知力上昇"
+      "name": "知力上昇",
+      "description": "<p>【知力】が1段階上昇している。</p>"
     },
     "Increased Spirit": {
-      "name": "精神上昇"
+      "name": "精神上昇",
+      "description": "<p>【精神】が1段階上昇している。</p>"
     },
     "Increased Strength": {
-      "name": "体力上昇"
+      "name": "体力上昇",
+      "description": "<p>【体力】が1段階上昇している。</p>"
     },
     "Injury Immunity": {
-      "name": "状態異常への耐性：大ケガ"
+      "name": "状態異常への耐性：大ケガ",
+      "description": "<p>状態異常【大ケガ】の影響を受けない。</p>"
     },
     "Luck": {
-      "name": "幸運"
+      "name": "幸運",
+      "description": "<p>チェックを1回振り直すことができる。</p>"
     },
     "Muddled Immunity": {
-      "name": "状態異常への耐性：ハイ"
+      "name": "状態異常への耐性：ハイ",
+      "description": "<p>状態異常【ハイ】の影響を受けない。</p>"
     },
     "Parasite Eggplant": {
-      "name": "パラサイト・ナス"
+      "name": "パラサイト・ナス",
+      "description": "<p>HPとMPに+10、イニシアティブ、コンディション、防護点に+1のボーナスを得る。</p>"
     },
     "Poison Immunity": {
-      "name": "状態異常への耐性：毒"
+      "name": "状態異常への耐性：毒",
+      "description": "<p>状態異常【毒】の影響を受けない。</p>"
     },
     "Reduced Dexterity": {
-      "name": "敏捷低下"
+      "name": "敏捷低下",
+      "description": "<p>【敏捷】が1段階減少している。</p>"
     },
     "Reduced Intelligence": {
-      "name": "知力低下"
+      "name": "知力低下",
+      "description": "<p>【知力】が1段階減少している。</p>"
     },
     "Reduced Spirit": {
-      "name": "精神低下"
+      "name": "精神低下",
+      "description": "<p>【精神】が1段階減少している。</p>"
     },
     "Reduced Strength": {
-      "name": "体力低下"
+      "name": "体力低下",
+      "description": "<p>【体力】が1段階減少している。</p>"
     },
     "Safety Zero": {
-      "name": "セーフティ・ゼロ"
+      "name": "セーフティ・ゼロ",
+      "description": "<p>HPが0以下になるダメージを受けたとき、1回だけHP1で踏みとどまる。</p>"
     },
     "Seven Fortune Frigate": {
-      "name": "セブンフォーチュン・フリゲート"
+      "name": "セブンフォーチュン・フリゲート",
+      "description": "<p>ファンブルがすべてクリティカルになる。</p>"
     },
     "Shock Immunity": {
-      "name": "状態異常への耐性：ショック"
+      "name": "状態異常への耐性：ショック",
+      "description": "<p>状態異常【ショック】の影響を受けない。</p>"
     },
     "Sickness Immunity": {
-      "name": "状態異常への耐性：病気"
+      "name": "状態異常への耐性：病気",
+      "description": "<p>状態異常【病気】の影響を受けない。</p>"
     },
     "Sprout Ability: Dexterity": {
-      "name": "スプラウト：敏捷"
+      "name": "スプラウト：敏捷",
+      "description": "<p>【敏捷】が12だった場合、20に上昇している。</p>"
     },
     "Sprout Ability: Intelligence": {
-      "name": "スプラウト：知力"
+      "name": "スプラウト：知力",
+      "description": "<p>【知力】が12だった場合、20に上昇している。</p>"
     },
     "Sprout Ability: Spirit": {
-      "name": "スプラウト：精神"
+      "name": "スプラウト：精神",
+      "description": "<p>【精神】が12だった場合、20に上昇している。</p>"
     },
     "Sprout Ability: Strength": {
-      "name": "スプラウト：体力"
+      "name": "スプラウト：体力",
+      "description": "<p>【体力】が12だった場合、20に上昇している。</p>"
     },
     "Weapon Grace: Blade": {
-      "name": "武の嗜み：剣"
+      "name": "武の嗜み：剣",
+      "description": "<p>剣を習得武器として扱う。すでに剣を習得している場合は、剣を使う命中チェックに+1のボーナスを得る。</p>"
     },
     "Weapon Grace: Bow": {
-      "name": "武の嗜み：弓"
+      "name": "武の嗜み：弓",
+      "description": "<p>弓を習得武器として扱う。すでに弓を習得している場合は、弓を使う命中チェックに+1のボーナスを得る。</p>"
     },
     "Weapon Grace: Polearm": {
-      "name": "武の嗜み：槍"
+      "name": "武の嗜み：槍",
+      "description": "<p>槍を習得武器として扱う。すでに槍を習得している場合は、槍を使う命中チェックに+1のボーナスを得る。</p>"
     },
     "Winter Sleep": {
-      "name": "フユノネムリ"
+      "name": "フユノネムリ",
+      "description": "<p>眠っている。自分の手番ごとに目標値6の[[/check str spi]]チェックを行い、成功すると目を覚ますが、その手番は終了する。ダメージを受けると即座に目を覚ます。</p>"
     }
   }
 }
