@@ -780,6 +780,9 @@
             "spent": {
               "label": "消費"
             }
+          },
+          "modifiers": {
+            "label": "アイテムの特徴"
           }
         }
       },
@@ -813,6 +816,9 @@
             "value": {
               "label": "価格（G）"
             }
+          },
+          "modifiers": {
+            "label": "アイテムの特徴"
           }
         },
         "CATEGORYGROUP": {
@@ -883,6 +889,9 @@
             "value": {
               "label": "サイズ"
             }
+          },
+          "properties": {
+            "label": "特性"
           }
         },
         "PROPERTIES": {
