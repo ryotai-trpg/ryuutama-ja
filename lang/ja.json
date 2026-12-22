@@ -654,7 +654,7 @@
       "description": "説明",
       "details": "詳細",
       "disabledEffects": "無効",
-      "durability": "耐久度（{value}/{max}）",
+      "durability": "耐久度({value}/{max})",
       "identifierError": "無効な識別子です。"
     },
     "PACKS": {
@@ -1051,9 +1051,9 @@
               }
             }
           },
-          "average": "平均型（6・6・6・6）",
-          "standard": "標準型（4・6・6・8）",
-          "specialized": "特化型（4・4・8・8）",
+          "average": "平均型(6・6・6・6)",
+          "standard": "標準型(4・6・6・8)",
+          "specialized": "特化型(4・4・8・8)",
           "hint": "3つのセットから1つを選択し、4つの能力値に好きなように割り振って、初期能力値を決定してください。"
         },
         "STATUS": {
