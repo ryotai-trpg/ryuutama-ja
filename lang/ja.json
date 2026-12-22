@@ -476,10 +476,10 @@
             }
           }
         },
-        "average": "平均型（6・6・6・6）",
+        "average": "平均型(6・6・6・6)",
         "label": "初期能力値の設定",
-        "specialized": "特化型（4・4・8・8）",
-        "standard": "標準型（4・6・6・8）"
+        "specialized": "特化型(4・4・8・8)",
+        "standard": "標準型(4・6・6・8)"
       },
       "STATUS_IMMUNITY": {
         "FIELDS": {
@@ -1092,7 +1092,7 @@
       "description": "説明",
       "details": "詳細",
       "disabledEffects": "無効",
-      "durability": "耐久度（{value}/{max}）",
+      "durability": "耐久度({value}/{max})",
       "identifierError": "無効な識別子です。"
     },
     "PACKS": {
