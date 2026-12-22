@@ -6,13 +6,10 @@ Ryuutama 1.4.2（Foundry VTT v13）に対応しています。
 翻訳の提案があればオンセ工房日本支部(Foundry VTT)のDiscordでご連絡いただくか、Pull Requestをお願いします。
 
 ## インストール方法
-FVTTの「モジュールを入手」メニューから検索してインストールしてください。
+FVTTの「モジュールをインストール」で、Foundryのバージョンに合わせて次のURLを「マニフェストURL」に入力してください。
 
-もしくは「URLを指定」にて、バージョン別に以下のURLを入力しインストールすることも可能です。
-
-```
-https://github.com/ryotai25/ryuutama-ja/releases/latest/download/module.json
-```
+- Foundry v14(Ryuutama 2.2.3): `https://github.com/ryotai25/ryuutama-ja/releases/latest/download/module.json`
+- Foundry v13(Ryuutama 1.4.x): `https://raw.githubusercontent.com/ryotai25/ryuutama-ja/v13/module.json`
 
 コンペンディウムの日本語化には[Babele](https://foundryvtt.com/packages/babele)が必要です。画面の文言だけなら、なくても日本語になります。
 
