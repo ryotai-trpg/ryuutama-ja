@@ -169,11 +169,11 @@
         },
         "baseDefensePoints": "基本防護点",
         "capacity": "所持サイズ",
-        "conditionHigh": "絶好調: {ability}",
+        "conditionHigh": "絶好調：{ability}",
         "conditionLow": "絶不調",
-        "damageReductionMagical": "魔法: {value}",
-        "damageReductionPhysical": "物理: {value}",
-        "defensePoints": "防護点: {value}",
+        "damageReductionMagical": "魔法：{value}",
+        "damageReductionPhysical": "物理：{value}",
+        "defensePoints": "防護点：{value}",
         "effectDuration": "効果時間",
         "effectSource": "発生元",
         "fumblePoints": "1ゾロポイント",
@@ -181,9 +181,9 @@
         "imageColor": "イメージカラー",
         "incantationLearned": "習得済みの呪文魔法",
         "incantationSpells": "呪文魔法",
-        "initiative": "イニシアティブ: {value}",
+        "initiative": "イニシアティブ：{value}",
         "seasonAffinity": "相性の良い季節",
-        "shieldDodge": "回避力: {value}",
+        "shieldDodge": "回避力：{value}",
         "conditionHighTooltip": "絶好調"
       },
       "TABS": {
@@ -214,7 +214,7 @@
           "view": "アイテムを表示"
         },
         "MISC": {
-          "classTag": "クラス: {name}"
+          "classTag": "クラス：{name}"
         }
       },
       "activeEffects": "有効",
@@ -239,18 +239,18 @@
       "statusSuppressedS": "抑",
       "temporaryEffects": "一時的な効果",
       "TAGS": {
-        "category": "カテゴリー: {category}",
+        "category": "カテゴリー：{category}",
         "dragonica": "ドラコニカNo. {number}",
         "level": "レベル{level}",
-        "masteredWeapon": "習得武器: {weapon}",
-        "season": "旬: {season}",
-        "specialtyTerrain": "得意な地形: {terrain}",
-        "specialtyWeather": "得意な天候: {weather}"
+        "masteredWeapon": "習得武器：{weapon}",
+        "season": "旬：{season}",
+        "specialtyTerrain": "得意な地形：{terrain}",
+        "specialtyWeather": "得意な天候：{weather}"
       }
     },
     "ABILITIES": {
       "CONFIG": {
-        "title": "{ability}設定: {name}",
+        "title": "{ability}設定：{name}",
         "base": "基本値"
       },
       "strength": "体力",
@@ -263,11 +263,11 @@
       "spiritAbbr": "精神"
     },
     "CONDITION": {
-      "title": "コンディション設定: {name}",
+      "title": "コンディション設定：{name}",
       "current": "現在コンディション"
     },
     "DEFENSE": {
-      "title": "防御設定: {name}",
+      "title": "防御設定：{name}",
       "modifiers": "ダメージ修正",
       "modifiersHint": "修正値は、このキャラクターが受けるすべてのダメージに加算されます。"
     },
@@ -279,7 +279,7 @@
       }
     },
     "RESOURCE": {
-      "title": "{resource}設定: {name}",
+      "title": "{resource}設定：{name}",
       "bonuses": "ボーナス",
       "stamina": "HP",
       "mental": "MP"
@@ -373,7 +373,7 @@
       },
       "noPrimaryParty": "メインパーティが指定されていません。",
       "openParty": "パーティを表示",
-      "targetNumber": "目標値: {number}"
+      "targetNumber": "目標値：{number}"
     },
     "ITEM": {
       "FIELDS": {
@@ -727,7 +727,7 @@
       "messageFlavorAbilities": "【{abilities}】{type}",
       "requestRoll": "ロールを要求",
       "situationalBonus": "状況ボーナス",
-      "title": "{type}設定: {name}",
+      "title": "{type}設定：{name}",
       "unmasteredWeaponHint": "習得していない武器での命中チェックには1HPのコストがかかります。",
       "weaponBroken": "{weapon}（壊れた）"
     },
@@ -759,7 +759,7 @@
       "LONG": "りゅうたま",
       "compendiumSource": "元の辞典データ",
       "source": "出典",
-      "title": "出典設定: {name}"
+      "title": "出典設定：{name}"
     },
     "STATUSES": {
       "injury": "大ケガ",
@@ -895,7 +895,7 @@
       "otherSkills": "その他のスキル"
     },
     "ATTACK": {
-      "title": "攻撃設定: {name}"
+      "title": "攻撃設定：{name}"
     },
     "DAMAGE": {
       "PROPERTIES": {
@@ -974,7 +974,7 @@
       },
       "ADVANCEMENT": {
         "configureTitle": "{name}の設定",
-        "title": "レベルアップ: {name}",
+        "title": "レベルアップ：{name}",
         "CLASS": {
           "FIELDS": {
             "choice": {
