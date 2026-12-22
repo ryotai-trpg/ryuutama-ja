@@ -458,7 +458,7 @@
           },
           "price": {
             "value": {
-              "label": "価格 (G)"
+              "label": "価格（G）"
             }
           }
         },
@@ -514,7 +514,7 @@
           },
           "price": {
             "value": {
-              "label": "価格 (G)"
+              "label": "価格（G）"
             }
           },
           "terrain": {
@@ -654,7 +654,7 @@
       "description": "説明",
       "details": "詳細",
       "disabledEffects": "無効",
-      "durability": "耐久度 ({value}/{max})",
+      "durability": "耐久度（{value}/{max}）",
       "identifierError": "無効な識別子です。"
     },
     "PACKS": {
@@ -921,7 +921,7 @@
       "FIELDS": {
         "price": {
           "value": {
-            "label": "価格 (G)"
+            "label": "価格（G）"
           }
         },
         "size": {
