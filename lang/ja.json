@@ -142,12 +142,12 @@
           "legendCombat": "戦闘",
           "legendMembers": "メンバー",
           "legendPlacement": "配置",
-          "notification": "パーティメンバーを配置: {name} ...",
+          "notification": "パーティメンバーを配置：{name} ...",
           "notificationDone": "パーティメンバーを全員配置しました！",
           "partyMembers": "パーティメンバーの位置",
           "selectArea": "範囲を選択",
           "selectAreaHint": "メンバーを1人ずつ手動で配置する代わりに、選択した範囲内へコマをランダムに配置します。",
-          "title": "メンバーを配置: {name}"
+          "title": "メンバーを配置：{name}"
         },
         "actorOwner": "所有者",
         "placeMembers": "メンバーを配置",
@@ -213,7 +213,7 @@
           "defaultAbility": "デフォルト（{ability}）",
           "groupAbility": "能力値",
           "groupFaces": "面数",
-          "title": "攻撃設定: {name}"
+          "title": "攻撃設定：{name}"
         },
         "CATEGORIES": {
           "demon": "妖魔",
@@ -226,7 +226,7 @@
         },
         "armor": "防護点",
         "baseArmor": "基本防護点",
-        "category": "カテゴリー: {category}",
+        "category": "カテゴリー：{category}",
         "configureAttack": "攻撃設定",
         "dragonica": "ドラコニカNo. {number}",
         "effectDuration": "効果時間",
@@ -236,7 +236,7 @@
         "magical": "魔法",
         "monsterDetails": "モンスター詳細",
         "physical": "物理",
-        "season": "旬: {season}",
+        "season": "旬：{season}",
         "specialAbility": "特殊能力"
       },
       "TRAVELER": {
@@ -272,10 +272,10 @@
           }
         },
         "TAGS": {
-          "dragonFavor": "季節の竜の守護: {season}",
-          "masteredWeapon": "習得武器: {weapon}",
-          "specialtyTerrain": "得意な地形: {terrain}",
-          "specialtyWeather": "得意な天候: {weather}"
+          "dragonFavor": "季節の竜の守護：{season}",
+          "masteredWeapon": "習得武器：{weapon}",
+          "specialtyTerrain": "得意な地形：{terrain}",
+          "specialtyWeather": "得意な天候：{weather}"
         },
         "noteTabs": {
           "appearance": "外見的特徴",
@@ -291,11 +291,11 @@
         "baseDefensePoints": "基本防護点",
         "browseSpells": "（クリックして{category}を閲覧）",
         "capacity": "所持サイズ",
-        "conditionHigh": "絶好調: {ability}",
+        "conditionHigh": "絶好調：{ability}",
         "conditionLow": "絶不調",
-        "damageReductionMagical": "魔法: {value}",
-        "damageReductionPhysical": "物理: {value}",
-        "defensePoints": "防護点: {value}",
+        "damageReductionMagical": "魔法：{value}",
+        "damageReductionPhysical": "物理：{value}",
+        "defensePoints": "防護点：{value}",
         "effectDuration": "効果時間",
         "effectSource": "発生元",
         "fumblePoints": "1ゾロポイント",
@@ -304,12 +304,12 @@
         "incantationLearned": "習得済みの呪文魔法",
         "incantationSpells": "呪文魔法",
         "increaseAbility": "{ability}を上昇",
-        "initiative": "イニシアティブ: {value}",
+        "initiative": "イニシアティブ：{value}",
         "level": "レベル{level}",
         "otherSkills": "その他のスキル",
         "rollCondition": "コンディション・チェックをロール",
         "seasonAffinity": "{category}と相性が良い",
-        "shieldDodge": "回避力: {value}",
+        "shieldDodge": "回避力：{value}",
         "skillSectionLabel": "{name}スキル"
       },
       "TABS": {
@@ -365,7 +365,7 @@
     },
     "ABILITIES": {
       "CONFIG": {
-        "title": "{ability}設定: {name}",
+        "title": "{ability}設定：{name}",
         "base": "基本値"
       },
       "strength": "体力",
@@ -517,7 +517,7 @@
         },
         "label": "習得武器の設定"
       },
-      "title": "レベルアップ: {name}"
+      "title": "レベルアップ：{name}"
     },
     "BROWSER": {
       "FILTERS": {
@@ -531,15 +531,15 @@
       },
       "noResults": "見つかりませんでした。左のフィルターを調整してください。",
       "openCompendiumBrowser": "辞典ブラウザを開く",
-      "selected": "選択中: {value} / {max}",
+      "selected": "選択中：{value} / {max}",
       "title": "りゅうたま辞典ブラウザ"
     },
     "CONDITION": {
-      "title": "コンディション設定: {name}",
+      "title": "コンディション設定：{name}",
       "current": "現在コンディション"
     },
     "DEFENSE": {
-      "title": "防御設定: {name}",
+      "title": "防御設定：{name}",
       "modifiers": "ダメージ修正",
       "modifiersHint": "修正値は、このキャラクターが受けるすべてのダメージに加算されます。"
     },
@@ -551,7 +551,7 @@
       }
     },
     "RESOURCE": {
-      "title": "{resource}設定: {name}",
+      "title": "{resource}設定：{name}",
       "bonuses": "ボーナス",
       "stamina": "HP",
       "mental": "MP"
@@ -644,7 +644,7 @@
       },
       "noPrimaryParty": "メインパーティが指定されていません。",
       "openParty": "パーティを表示",
-      "targetNumber": "目標値: {number}"
+      "targetNumber": "目標値：{number}"
     },
     "ITEM": {
       "FIELDS": {
@@ -705,7 +705,7 @@
         },
         "effectApplied": "適用する効果",
         "damage": "ダメージ",
-        "durationEffectName": "効果時間: {item}",
+        "durationEffectName": "効果時間：{item}",
         "durationHint": "ここで指定した効果時間は、主効果の本来の効果時間より優先されます。主効果を指定しない場合は、効果時間を管理するための汎用の効果が作成されます。",
         "durationLabel": "効果時間",
         "healing": "回復",
@@ -1175,7 +1175,7 @@
       "messageFlavorAbilities": "【{abilities}】{type}",
       "requestRoll": "ロールを要求",
       "situationalBonus": "状況ボーナス",
-      "title": "{type}設定: {name}",
+      "title": "{type}設定：{name}",
       "unmasteredWeaponHint": "習得していない武器での命中チェックには1HPのコストがかかります。",
       "weaponBroken": "{weapon}（壊れた）"
     },
@@ -1220,7 +1220,7 @@
       "LONG": "りゅうたま",
       "compendiumSource": "元の辞典データ",
       "source": "出典",
-      "title": "出典設定: {name}"
+      "title": "出典設定：{name}"
     },
     "STATUSES": {
       "injury": "大ケガ",
@@ -1245,20 +1245,20 @@
       "highlands": "丘陵"
     },
     "TOOLTIP": {
-      "accuracy": "命中: {formula}",
-      "capacity": "容量: {formula}",
-      "damage": "ダメージ: {formula}",
-      "defense": "防護点: {formula}",
-      "dodge": "回避力: {formula}",
-      "duration": "効果時間: {formula}",
+      "accuracy": "命中：{formula}",
+      "capacity": "容量：{formula}",
+      "damage": "ダメージ：{formula}",
+      "defense": "防護点：{formula}",
+      "dodge": "回避力：{formula}",
+      "duration": "効果時間：{formula}",
       "mastered": "習得済み",
       "notMastered": "未習得",
-      "penalty": "ペナルティ: {formula}",
-      "range": "距離: {formula}",
-      "riders": "乗員数: {formula}",
-      "target": "対象: {formula}",
-      "terrain": "地形: {label}",
-      "waterCapacity": "水の容量: {formula}"
+      "penalty": "ペナルティ：{formula}",
+      "range": "距離：{formula}",
+      "riders": "乗員数：{formula}",
+      "target": "対象：{formula}",
+      "terrain": "地形：{label}",
+      "waterCapacity": "水の容量：{formula}"
     },
     "WEATHER": {
       "blizzard": "猛吹雪",
