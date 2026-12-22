@@ -9,11 +9,11 @@
   },
   "entries": {
     "Accuracy +1": {
-      "name": "命中+1",
+      "name": "命中チェック+1",
       "description": "<p>命中チェックに+1のボーナスを得る。</p>"
     },
     "Accuracy -2": {
-      "name": "命中-2",
+      "name": "命中チェック-2",
       "description": "<p>命中チェックに-2のペナルティを受ける。</p>"
     },
     "Autumn's Dusk": {
@@ -121,19 +121,19 @@
       "description": "<p>状態異常【毒】の影響を受けない。</p>"
     },
     "Reduced Dexterity": {
-      "name": "敏捷低下",
+      "name": "敏捷減少",
       "description": "<p>【敏捷】が1段階減少している。</p>"
     },
     "Reduced Intelligence": {
-      "name": "知力低下",
+      "name": "知力減少",
       "description": "<p>【知力】が1段階減少している。</p>"
     },
     "Reduced Spirit": {
-      "name": "精神低下",
+      "name": "精神減少",
       "description": "<p>【精神】が1段階減少している。</p>"
     },
     "Reduced Strength": {
-      "name": "体力低下",
+      "name": "体力減少",
       "description": "<p>【体力】が1段階減少している。</p>"
     },
     "Safety Zero": {

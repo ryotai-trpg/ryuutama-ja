@@ -1049,7 +1049,7 @@
         },
         "TARGET": {
           "allAreas": "全エリア",
-          "area": "1エリア",
+          "area": "エリア1つ",
           "special": "特殊"
         },
         "activation": "発動",
